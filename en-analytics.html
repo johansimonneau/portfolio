@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Consent Mode : refus par défaut tant que l'utilisateur n'a pas choisi -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'analytics_storage': 'denied',
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied'
+});
+(function() {
+  var consent = localStorage.getItem('cookie_consent');
+  if (consent === 'accepted') {
+    gtag('consent', 'update', { 'analytics_storage': 'granted' });
+  }
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analytics &amp; GA4 Tracking Consultant in Chambéry | Freelance</title>
+<meta name="description" content="Freelance analytics consultant based in Chambéry: GA4, GTM, Conversion API, Amplitude. Reliable tracking and decision-oriented dashboards to drive your ROI.">
+
+<link rel="canonical" href="https://www.johansimonneau.fr/en-analytics">
+<link rel="alternate" hreflang="fr" href="https://www.johansimonneau.fr/analytics">
+<link rel="alternate" hreflang="en" href="https://www.johansimonneau.fr/en-analytics">
+<link rel="alternate" hreflang="x-default" href="https://www.johansimonneau.fr/analytics">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Johan Simonneau">
+<meta property="og:title" content="Freelance Analytics Consultant in Chambéry | Tracking &amp; Data Marketing">
+<meta property="og:description" content="Based in Chambéry, France. GA4, GTM, Conversion API, Amplitude, Mixpanel. Reliable tracking and decision-oriented dashboards to drive your ROI.">
+<meta property="og:url" content="https://www.johansimonneau.fr/en-analytics">
+<meta property="og:image" content="https://www.johansimonneau.fr/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.johansimonneau.fr/assets/img/og-default.png">
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<link rel="preload" href="assets/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pillar.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "serviceType": "Analytics / Tracking & Data Marketing",
+      "provider": {
+        "@id": "https://www.johansimonneau.fr/#person",
+        "@type": "Person",
+        "name": "Johan Simonneau",
+        "url": "https://www.johansimonneau.fr",
+        "sameAs": [
+          "https://www.linkedin.com/in/johansimonneau/"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Chambéry",
+          "addressRegion": "Auvergne-Rhône-Alpes",
+          "addressCountry": "FR"
+        }
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Chambéry"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Auvergne-Rhône-Alpes"
+        },
+        {
+          "@type": "Country",
+          "name": "France"
+        }
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "SMEs, startups, B2B and B2C scale-ups"
+      },
+      "description": "Freelance Analytics consultant: setting up and running tracking (GA4, GTM, Conversion API, Amplitude, Mixpanel) for reliable marketing decisions."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why isn't my Google Ads/Meta tracking reliable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Third-party cookie restrictions and iOS 14.5+ reduce browser-side visibility. The Conversion API (server-side tracking) helps make up for part of that data loss."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GA4 vs Amplitude/Mixpanel — which should I choose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GA4 is well suited to an overall view of traffic and conversions. Amplitude and Mixpanel are better suited to fine-grained product behavior analysis (notably for apps and SaaS). The right choice depends on your specific needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Conversion API and why does it matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's a server-side tracking method that sends conversion data directly to the ad platform, without relying solely on the browser — more reliable against cookie blockers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a tracking audit + overhaul take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually 2 to 4 weeks depending on the complexity of the existing ecosystem (number of platforms, data sources to sync)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you train our teams?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, training is an integral part of the methodology, to make sure your teams are self-sufficient after the engagement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer an audit before committing to an engagement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, an initial audit helps assess the current reliability of your tracking before any engagement decision."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a freelance GA4 or tracking consultant cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An audit of existing tracking usually takes 1 to 3 days; a full overhaul (GA4, GTM, Conversion API) takes a few more days depending on site complexity. My day rate starts at €550, with a decreasing rate depending on engagement length and day volume (details on the pricing page)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work as an analytics consultant in Lyon, Annecy, Grenoble or Geneva?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I'm based in Chambéry and work on-site in Chambéry, Annecy, Grenoble, Lyon and Geneva, and remotely for Paris, the rest of France, and international clients."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PTBVL88D"
+height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/en" class="logo">
+      <img src="assets/img/logo-js.png" alt="Johan Simonneau" width="36" height="36" class="logo-img">
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li class="has-megamenu">
+          <button class="services-trigger" id="servicesTrigger" aria-expanded="false" aria-controls="servicesMenu">
+            Services
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="services-menu" id="servicesMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Acquisition</p>
+                <a href="/en-sea" class="services-menu-item">
+                  <span class="services-menu-item-title">SEA</span>
+                  <span class="services-menu-item-desc">Google Ads Search, Shopping, Display, YouTube.</span>
+                </a>
+                <a href="/en-sma" class="services-menu-item">
+                  <span class="services-menu-item-title">SMA</span>
+                  <span class="services-menu-item-desc">Meta Ads, TikTok Ads, LinkedIn Ads, UGC.</span>
+                </a>
+                <a href="/en-mobile-marketing" class="services-menu-item">
+                  <span class="services-menu-item-title">Mobile Marketing</span>
+                  <span class="services-menu-item-desc">ASO, Apple Search Ads, mobile tracking.</span>
+                </a>
+              </div>
+
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Visibility &amp; performance</p>
+                <a href="/en-seo" class="services-menu-item">
+                  <span class="services-menu-item-title">SEO</span>
+                  <span class="services-menu-item-desc">Technical audits, semantic content clusters, link building.</span>
+                </a>
+                <a href="/en-geo" class="services-menu-item">
+                  <span class="services-menu-item-title">GEO</span>
+                  <span class="services-menu-item-desc">Visibility in ChatGPT, Claude and Perplexity answers.</span>
+                </a>
+                <a href="/en-analytics" class="services-menu-item" aria-current="page">
+                  <span class="services-menu-item-title">Analytics</span>
+                  <span class="services-menu-item-desc">GA4, GTM, Conversion API, dashboards.</span>
+                </a>
+                <a href="/en-cro" class="services-menu-item">
+                  <span class="services-menu-item-title">CRO</span>
+                  <span class="services-menu-item-desc">A/B testing, funnel and page optimization.</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="services-menu-footer">
+              <p>A question about any of these levers?</p>
+              <a href="/en#contact" class="btn btn-primary services-menu-cta">Contact me</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/ressources">Resources</a></li>
+        <li><a href="/barometre-ia-growth-marketing" class="nav-baro-link">AI Barometer</a></li>
+        <li><a href="/en-tarifs">Pricing</a></li>
+        <li><a href="/en-realisations">Case Studies</a></li>
+        <li><a href="/en-a-propos">About</a></li>
+        <li class="has-megamenu lang-switch">
+          <button class="services-trigger" id="langTrigger" aria-expanded="false" aria-controls="langMenu">
+            <span class="lang-flag" aria-hidden="true">🇬🇧</span> EN
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="services-menu services-menu--single" id="langMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <a href="/analytics" class="services-menu-item" hreflang="fr" lang="fr">
+                  <span class="services-menu-item-title"><span class="lang-flag" aria-hidden="true">🇫🇷</span> Français</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="/en#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-blob" aria-hidden="true"></div>
+    <div class="hero-square" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <ul class="hero-pills" data-reveal data-reveal-group>
+        <li data-reveal>GA4</li>
+        <li data-reveal>GTM</li>
+        <li data-reveal>Conversion API</li>
+        <li data-reveal>Amplitude</li>
+      </ul>
+
+      <p class="eyebrow" data-reveal>Freelance Analytics consultant based in Chambéry, France</p>
+      <h1 class="hero-title">
+        I make your data reliable, for clear-eyed marketing decisions
+      </h1>
+      <p class="hero-tagline" data-reveal>
+        Without reliable tracking, every acquisition strategy flies blind. For 8 years, based in Chambéry, I've structured measurement — GA4, GTM, Conversion API — so it actually serves your decisions, not just your monthly reports.
+      </p>
+      <div class="hero-actions" data-reveal>
+        <a href="#contact" class="btn btn-primary">Book a free audit</a>
+        <a href="#resultats" class="btn btn-ghost">See client results ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEFINITION -->
+  <section class="section" id="definition">
+    <div class="container pillar-grid">
+      <div class="pillar-grid-head" data-reveal="left">
+        <p class="eyebrow">Definition</p>
+        <h2 class="section-title">What is marketing Analytics?</h2>
+      </div>
+      <div class="pillar-grid-body" data-reveal="right">
+        <p><strong>Marketing Analytics</strong> covers the setup and ongoing management of measurement tools — <strong>GA4</strong>, <strong>Google Tag Manager</strong>, <strong>Conversion API</strong>, <strong>Amplitude</strong>, <strong>Mixpanel</strong> — to turn traffic and behavior data into business decisions.</p>
+        <p>Without reliable tracking, every acquisition strategy (SEA, SMA, SEO) flies blind: optimizations end up relying on incomplete or poorly attributed data, which leads to bad — sometimes costly — budget decisions.</p>
+        <p class="pillar-note">Analytics is the foundation that makes CRO possible. <a href="/en-cro">See the CRO page →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- POURQUOI FREELANCE -->
+  <section class="section section-alt" id="pourquoi-freelance">
+    <div class="container">
+      <div class="section-head" data-reveal="scale">
+        <p class="eyebrow">Why me</p>
+        <h2 class="section-title">A freelance Analytics consultant rather than an agency</h2>
+      </div>
+
+      <div class="card-grid" data-reveal-group>
+        <article class="card" data-reveal data-tilt>
+          <h3 class="card-title">A business-first approach</h3>
+          <p class="card-text">Tracking only has value if it answers business questions, not just technical ones.</p>
+        </article>
+        <article class="card" data-reveal data-tilt>
+          <h3 class="card-title">Methodological rigor</h3>
+          <p class="card-text">A poorly designed tagging plan produces wrong data that looks correct — the real risk isn't a lack of data, but bad data mistaken for reliable.</p>
+        </article>
+        <article class="card" data-reveal data-tilt>
+          <h3 class="card-title">Built for small &amp; mid-sized accounts</h3>
+          <p class="card-text">Tracking structured for smaller data volumes, where every conversion counts.</p>
+        </article>
+        <article class="card" data-reveal data-tilt>
+          <h3 class="card-title">Training, not just delivery</h3>
+          <p class="card-text">Your teams gain real autonomy in reading and using the data.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHODOLOGIE -->
+  <section class="section" id="methodologie">
+    <div class="container">
+      <div class="section-head" data-reveal="scale">
+        <p class="eyebrow">Method</p>
+        <h2 class="section-title">My Analytics methodology</h2>
+      </div>
+
+      <ol class="pillar-steps" data-reveal-group>
+        <li data-reveal>
+          <span class="pillar-steps-num">01</span>
+          <div>
+            <h3>Audit of existing tracking</h3>
+            <p>Identifying gaps, duplicates and missing data between ad platforms, the CRM and the analytics tool.</p>
+          </div>
+        </li>
+        <li data-reveal>
+          <span class="pillar-steps-num">02</span>
+          <div>
+            <h3>Defining the tagging plan</h3>
+            <p>Mapping the conversion events that actually matter for the business.</p>
+          </div>
+        </li>
+        <li data-reveal>
+          <span class="pillar-steps-num">03</span>
+          <div>
+            <h3>Implementation</h3>
+            <p>GA4, Google Tag Manager, Conversion API, mobile SDKs — with particular attention to server-side reliability.</p>
+          </div>
+        </li>
+        <li data-reveal>
+          <span class="pillar-steps-num">04</span>
+          <div>
+            <h3>Building dashboards</h3>
+            <p>Decision-oriented dashboards, not reports that stack up metrics with no hierarchy.</p>
+          </div>
+        </li>
+        <li data-reveal>
+          <span class="pillar-steps-num">05</span>
+          <div>
+            <h3>Team training &amp; documentation</h3>
+            <p>So tracking stays maintainable after the engagement ends.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PERIMETRE -->
+  <section class="section section-alt" id="perimetre">
+    <div class="container">
+      <div class="section-head" data-reveal="scale">
+        <p class="eyebrow">Scope</p>
+        <h2 class="section-title">What I actually handle</h2>
+      </div>
+      <ul class="hero-pills pillar-tags" data-reveal-group>
+        <li data-reveal>GA4 &amp; Google Tag Manager</li>
+        <li data-reveal>Conversion API (Meta CAPI)</li>
+        <li data-reveal>Server-side tracking</li>
+        <li data-reveal>Amplitude</li>
+        <li data-reveal>Mixpanel</li>
+        <li data-reveal>CRM sync</li>
+        <li data-reveal>Dashboards &amp; reporting</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- RESULTATS -->
+  <section class="section" id="resultats">
+    <div class="container">
+      <div class="section-head" data-reveal="scale">
+        <p class="eyebrow">Results</p>
+        <h2 class="section-title">Results delivered for clients</h2>
+        <p class="section-lead">Since Analytics is a foundation rather than a direct growth lever, these results reflect its contribution within broader strategies. Full details available on request.</p>
+      </div>
+
+      <div class="project-grid" data-reveal-group>
+        <article class="project-card project-card--noimg" data-reveal data-tilt>
+          <div class="project-body">
+            <p class="project-tag">Strengthened data &amp; tracking infrastructure</p>
+            <h3 class="project-title">Pentalog — Foundation via GTM/GA</h3>
+            <div class="project-metrics">
+              <span><strong>+62%</strong> conversions</span>
+              <span><strong>-55%</strong> CPA</span>
+              <span><strong>5.9</strong> ROAS</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card project-card--noimg" data-reveal data-tilt>
+          <div class="project-body">
+            <p class="project-tag">Tracking &amp; attribution overhaul</p>
+            <h3 class="project-title">SkillValue — Acquisition foundation</h3>
+            <div class="project-metrics">
+              <span><strong>x10</strong> conversions</span>
+              <span><strong>78%</strong> transformation rate</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card project-card--noimg" data-reveal data-tilt>
+          <div class="project-body">
+            <p class="project-tag">Continuous tracking optimization</p>
+            <h3 class="project-title">Tiime — Foundation for growth</h3>
+            <div class="project-metrics">
+              <span><strong>+900%</strong> over 3 years</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- POUR QUI -->
+  <section class="section section-alt" id="pour-qui">
+    <div class="container about-grid pillar-forqui">
+      <div>
+        <p class="eyebrow">Who it's for</p>
+        <h2 class="section-title">What kinds of companies?</h2>
+      </div>
+      <ul class="about-facts pillar-list">
+        <li>Any company investing in paid acquisition that wants more reliable decisions</li>
+        <li>In-house marketing teams wanting more autonomy over their data</li>
+        <li>Multi-channel companies needing a consolidated view of attribution</li>
+      </ul>
+      <div class="pillar-related">
+        <span class="pillar-related-label">See also</span>
+        <a href="/en-cro" class="pillar-related-link">CRO →</a>
+        <a href="/en-sea" class="pillar-related-link">SEA →</a>
+        <a href="/en-sma" class="pillar-related-link">SMA →</a>
+        <a href="/en-seo" class="pillar-related-link">SEO →</a>
+        <a href="/en-mobile-marketing" class="pillar-related-link">Mobile Marketing →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- POUR ALLER PLUS LOIN -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="pillar-related">
+        <span class="pillar-related-label">Go further (French pages)</span>
+        <a href="/marque-blanche" class="pillar-related-link">White-label for agencies →</a>
+        <a href="/consultant-ga4" class="pillar-related-link">GA4 Consultant →</a>
+        <a href="/conversion-api-tracking-server-side" class="pillar-related-link">Conversion API →</a>
+        <a href="/amplitude-mixpanel" class="pillar-related-link">Amplitude & Mixpanel →</a>
+        <a href="/tracking-mobile" class="pillar-related-link">Mobile tracking →</a>
+      </div>
+      <div class="pillar-related">
+        <span class="pillar-related-label">From the blog (French)</span>
+        <a href="/ga4-erreurs-configuration-courantes" class="pillar-related-link">5 GA4 configuration mistakes that skew your data →</a>
+        <a href="/attribution-multi-touch-dernier-clic" class="pillar-related-link">Why last-click lies about your ROI →</a>
+        <a href="/server-side-tracking-conversion-api" class="pillar-related-link">Why the Conversion API is no longer optional →</a>
+        <a href="/rgpd-marketing-digital-tracking-2026" class="pillar-related-link">What GDPR really allows in 2026 →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="pres-de-chez-vous">
+    <div class="container">
+      <div class="pillar-related">
+        <span class="pillar-related-label">Near you (French pages)</span>
+        <a href="/consultant-marketing-digital-chambery" class="pillar-related-link">Analytics consultant in Chambéry →</a>
+        <a href="/consultant-marketing-digital-lyon" class="pillar-related-link">Analytics consultant in Lyon →</a>
+        <a href="/consultant-marketing-digital-annecy" class="pillar-related-link">Analytics consultant in Annecy →</a>
+        <a href="/consultant-marketing-digital-grenoble" class="pillar-related-link">Analytics consultant in Grenoble →</a>
+        <a href="/consultant-marketing-digital-geneve" class="pillar-related-link">Analytics consultant in Geneva →</a>
+        <a href="/consultant-marketing-digital-paris" class="pillar-related-link">Analytics consultant in Paris →</a>
+      </div>
+      <div class="pillar-related">
+        <span class="pillar-related-label">Worth reading (French)</span>
+        <a href="/mixpanel-vs-ga4-analytics-produit" class="pillar-related-link">Mixpanel vs GA4 →</a>
+        <a href="/ga4-erreurs-configuration-courantes" class="pillar-related-link">5 GA4 mistakes →</a>
+        <a href="/attribution-multi-touch-dernier-clic" class="pillar-related-link">Multi-touch attribution →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head" data-reveal="scale">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="section-title">Frequently asked questions</h2>
+      </div>
+      <div class="pillar-faq" data-reveal-group>
+        <details data-reveal>
+          <summary>Why isn't my Google Ads/Meta tracking reliable?</summary>
+          <p>Third-party cookie restrictions and iOS 14.5+ reduce browser-side visibility. The Conversion API (server-side tracking) helps make up for part of that data loss.</p>
+        </details>
+        <details data-reveal>
+          <summary>GA4 vs Amplitude/Mixpanel — which should I choose?</summary>
+          <p>GA4 is well suited to an overall view of traffic and conversions. Amplitude and Mixpanel are better suited to fine-grained product behavior analysis (notably for apps and SaaS). The right choice depends on your specific needs.</p>
+        </details>
+        <details data-reveal>
+          <summary>What is the Conversion API and why does it matter?</summary>
+          <p>It's a server-side tracking method that sends conversion data directly to the ad platform, without relying solely on the browser — more reliable against cookie blockers.</p>
+        </details>
+        <details data-reveal>
+          <summary>How long does a tracking audit + overhaul take?</summary>
+          <p>Usually 2 to 4 weeks depending on the complexity of the existing ecosystem (number of platforms, data sources to sync).</p>
+        </details>
+        <details data-reveal>
+          <summary>Do you train our teams?</summary>
+          <p>Yes, training is an integral part of the methodology, to make sure your teams are self-sufficient after the engagement.</p>
+        </details>
+        <details data-reveal>
+          <summary>Do you offer an audit before committing to an engagement?</summary>
+          <p>Yes, an initial audit helps assess the current reliability of your tracking before any engagement decision.</p>
+        </details>
+        <details data-reveal>
+          <summary>How much does a freelance GA4 or tracking consultant cost?</summary>
+          <p>An audit of existing tracking usually takes 1 to 3 days; a full overhaul (GA4, GTM, Conversion API) takes a few more days depending on site complexity. My day rate starts at €550, with a decreasing rate depending on engagement length and day volume (details on the <a href="/en-tarifs">pricing page</a>).</p>
+        </details>
+        <details data-reveal>
+          <summary>Do you work as an analytics consultant in Lyon, Annecy, Grenoble or Geneva?</summary>
+          <p>Yes. I'm based in Chambéry and work on-site in <a href="/consultant-marketing-digital-chambery">Chambéry</a>, <a href="/consultant-marketing-digital-annecy">Annecy</a>, <a href="/consultant-marketing-digital-grenoble">Grenoble</a>, <a href="/consultant-marketing-digital-lyon">Lyon</a> and <a href="/consultant-marketing-digital-geneve">Geneva</a>, and remotely for <a href="/consultant-marketing-digital-paris">Paris</a>, the rest of France, and international clients.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container contact-inner" data-reveal="scale">
+      <p class="eyebrow">Contact</p>
+      <h2 class="section-title">Let's talk about your tracking infrastructure</h2>
+      <p class="section-lead">An initial audit helps identify the gaps and the priorities for making it reliable.</p>
+      <div class="hero-actions contact-actions">
+        <a href="https://calendly.com/johan-simonneau/30min" class="btn btn-primary btn-large" target="_blank" rel="noopener">Book a call</a>
+        <a href="#" class="js-mailto btn btn-ghost btn-large btn-ghost-on-dark" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">Contact me</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/en" class="logo">
+        <img src="assets/img/logo-js-white.webp" alt="Johan Simonneau" width="36" height="36" class="logo-img" loading="lazy">
+      </a>
+      <p>Johan Simonneau · Traffic Management &amp; Acquisition Consultant based in Chambéry, France.</p>
+      <p>8+ years of acquisition expertise in B2B and B2C, generating revenue for your business.</p>
+      <p class="footer-cities">Marketing &amp; growth consultant based in <a href="/consultant-marketing-digital-chambery">Chambéry</a>, also serving <a href="/consultant-marketing-digital-aix-les-bains">Aix-les-Bains</a>, <a href="/consultant-marketing-digital-lyon">Lyon</a>, <a href="/consultant-marketing-digital-annecy">Annecy</a>, <a href="/consultant-marketing-digital-grenoble">Grenoble</a>, <a href="/consultant-marketing-digital-geneve">Geneva</a> and <a href="/consultant-marketing-digital-paris">Paris</a> — and remotely worldwide.</p>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Services</p>
+      <ul>
+        <li><a href="/en-sea">SEA</a></li>
+        <li><a href="/en-sma">SMA</a></li>
+        <li><a href="/en-seo">SEO</a></li>
+        <li><a href="/en-geo">GEO</a></li>
+        <li><a href="/en-mobile-marketing">Mobile Marketing</a></li>
+        <li><a href="/en-analytics">Analytics</a></li>
+        <li><a href="/en-cro">CRO</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Navigation</p>
+      <ul>
+        <li><a href="/en-tarifs">Pricing</a></li>
+        <li><a href="/en-realisations">Case Studies</a></li>
+        <li><a href="/en-a-propos">About</a></li>
+        <li><a href="/diagnostic">Free diagnostic</a></li>
+        <li><a href="/blog">Blog (French)</a></li>
+        <li><a href="/sim-lab">SIM Lab</a></li>
+        <li><a href="/comment-je-travaille">How I work</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <p class="footer-heading">Contact</p>
+      <ul>
+        <li><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/johansimonneau/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2026 Johan Simonneau. All rights reserved.</p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="/mentions-legales">Legal notice (French)</a>
+      <a href="/politique-de-confidentialite">Privacy policy (French)</a>
+      <a href="/cgp">Terms (French)</a>
+      <a href="#" id="cookieManage">Manage cookies</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+<script src="cookie-consent.js" defer></script>
+<script src="utm-tracking.js" defer></script>
+<script src="impact-semrush.js" defer></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
