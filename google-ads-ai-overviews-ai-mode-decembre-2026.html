@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Consent Mode : refus par défaut tant que l'utilisateur n'a pas choisi -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'analytics_storage': 'denied',
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied'
+});
+(function() {
+  var consent = localStorage.getItem('cookie_consent');
+  if (consent === 'accepted') {
+    gtag('consent', 'update', { 'analytics_storage': 'granted' });
+  }
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vos Google Ads dans AI Overviews et AI Mode : ce que Google a changé début décembre 2026 | Blog — Johan Simonneau</title>
+<meta name="description" content="Début décembre 2026, Google a mis à jour sa documentation Google Ads : les mots clés exact et expression sur Search deviennent éligibles aux annonces dans AI Overviews et AI Mode. Ce qui est documenté, ce qui ne dépend pas de vous, et ce qu'il faut vérifier dans votre compte.">
+
+<link rel="canonical" href="https://www.johansimonneau.fr/google-ads-ai-overviews-ai-mode-decembre-2026">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Vos Google Ads dans AI Overviews et AI Mode : ce que Google a changé début décembre 2026">
+<meta property="og:description" content="Début décembre 2026, Google a mis à jour sa documentation Google Ads : les mots clés exact et expression sur Search deviennent éligibles aux annonces dans AI Overviews et AI Mode. Ce qui est documenté, ce qui ne dépend pas de vous, et ce qu'il faut vérifier dans votre compte.">
+<meta property="og:url" content="https://www.johansimonneau.fr/google-ads-ai-overviews-ai-mode-decembre-2026">
+<meta property="og:image" content="https://www.johansimonneau.fr/assets/img/blog-google-ads-ai-overviews-ai-mode-decembre-2026-hero.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.johansimonneau.fr/assets/img/blog-google-ads-ai-overviews-ai-mode-decembre-2026-hero.png">
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<link rel="preload" href="assets/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.johansimonneau.fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.johansimonneau.fr/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Vos Google Ads dans AI Overviews et AI Mode : ce que Google a changé début décembre 2026", "item": "https://www.johansimonneau.fr/google-ads-ai-overviews-ai-mode-decembre-2026" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Vos Google Ads dans AI Overviews et AI Mode : ce que Google a changé début décembre 2026",
+      "image": "https://www.johansimonneau.fr/assets/img/blog-google-ads-ai-overviews-ai-mode-decembre-2026-hero.png",
+      "author": {
+        "@type": "Person",
+        "name": "Johan Simonneau",
+        "url": "https://www.johansimonneau.fr"
+      },
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "description": "Début décembre 2026, Google a mis à jour sa documentation Google Ads : les mots clés exact et expression sur Search deviennent éligibles aux annonces dans AI Overviews et AI Mode. Ce qui est documenté, ce qui ne dépend pas de vous, et ce qu'il faut vérifier dans votre compte.",
+      "mainEntityOfPage": "https://www.johansimonneau.fr/google-ads-ai-overviews-ai-mode-decembre-2026"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qu'est-ce qui a changé début décembre 2026 sur les annonces dans AI Overviews et AI Mode ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google a mis à jour sa page d'aide Google Ads sur les annonces dans les expériences IA de la recherche : les mots clés en requête exacte et en expression sur Search sont désormais documentés comme éligibles aux annonces dans AI Overviews et AI Mode, dès lors que la requête de l'utilisateur exprime une intention commerciale directe. Le changement a été repéré et daté du 4 décembre 2026 par Search Engine Roundtable, qui cite la documentation Google Ads elle-même."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il activer une option spécifique pour apparaître dans AI Overviews ou AI Mode ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Selon Google, les campagnes Search, Shopping et Performance Max existantes sont automatiquement éligibles via l'enchère Google Ads classique, sans paramètre à activer. À l'inverse, il n'existe pas non plus d'option pour cibler ces emplacements exclusivement, ni pour s'en exclure indépendamment du reste de la Recherche."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dans quels pays ces annonces sont-elles disponibles ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "D'après la documentation Google Ads consultée début décembre 2026, douze pays sont listés : Australie, Canada, Inde, Indonésie (AI Overviews uniquement), Kenya, Malaisie, Nouvelle-Zélande, Nigeria, Pakistan (annonces texte uniquement), Philippines, Singapour et États-Unis."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PTBVL88D"
+height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo">
+      <img src="assets/img/logo-js.png" alt="Johan Simonneau" width="36" height="36" class="logo-img">
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li class="has-megamenu">
+          <button class="services-trigger" id="servicesTrigger" aria-expanded="false" aria-controls="servicesMenu">
+            Services
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="services-menu" id="servicesMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Acquisition</p>
+                <a href="/sea" class="services-menu-item">
+                  <span class="services-menu-item-title">SEA</span>
+                  <span class="services-menu-item-desc">Google Ads Search, Shopping, Display, YouTube.</span>
+                </a>
+                <a href="/sma" class="services-menu-item">
+                  <span class="services-menu-item-title">SMA</span>
+                  <span class="services-menu-item-desc">Meta Ads, TikTok Ads, LinkedIn Ads, UGC.</span>
+                </a>
+                <a href="/mobile-marketing" class="services-menu-item">
+                  <span class="services-menu-item-title">Mobile Marketing</span>
+                  <span class="services-menu-item-desc">ASO, Apple Search Ads, tracking mobile.</span>
+                </a>
+              </div>
+
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Visibilité &amp; performance</p>
+                <a href="/seo" class="services-menu-item">
+                  <span class="services-menu-item-title">SEO</span>
+                  <span class="services-menu-item-desc">Audit technique, cocons sémantiques, netlinking.</span>
+                </a>
+                <a href="/geo" class="services-menu-item">
+                  <span class="services-menu-item-title">GEO</span>
+                  <span class="services-menu-item-desc">Visibilité dans les réponses ChatGPT, Claude, Perplexity.</span>
+                </a>
+                <a href="/analytics" class="services-menu-item">
+                  <span class="services-menu-item-title">Analytics</span>
+                  <span class="services-menu-item-desc">GA4, GTM, Conversion API, tableaux de bord.</span>
+                </a>
+                <a href="/cro" class="services-menu-item">
+                  <span class="services-menu-item-title">CRO</span>
+                  <span class="services-menu-item-desc">A/B testing, optimisation de funnel et de pages.</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="services-menu-footer">
+              <p>Une question sur l'un de ces leviers&nbsp;?</p>
+              <a href="/#contact" class="btn btn-primary services-menu-cta">Contactez-moi</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/ressources">Ressources</a></li>
+        <li><a href="/barometre-ia-growth-marketing" class="nav-baro-link">Baromètre IA</a></li>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li class="has-megamenu lang-switch">
+          <button class="services-trigger" id="langTrigger" aria-expanded="false" aria-controls="langMenu">
+            <span class="lang-flag" aria-hidden="true">🇫🇷</span> FR
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="services-menu services-menu--single" id="langMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <a href="/en" class="services-menu-item" hreflang="en" lang="en">
+                  <span class="services-menu-item-title"><span class="lang-flag" aria-hidden="true">🇬🇧</span> English</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="/#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="sub-breadcrumb" aria-label="Fil d'Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="/">Accueil</a></li>
+      <li class="sep">/</li>
+      <li><a href="/blog">Blog</a></li>
+      <li class="sep">/</li>
+      <li aria-current="page">Google Ads dans AI Overviews et AI Mode</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="sub-header">
+    <div class="container sub-header-inner">
+      <a href="/blog" class="sub-pillar-tag">Blog</a>
+      <h1>Vos Google Ads dans AI Overviews et AI Mode : ce que Google a changé début décembre 2026</h1>
+      <p class="sub-hook">Google a mis à jour sa documentation Google Ads début décembre 2026 : les mots clés exact et expression deviennent éligibles aux annonces affichées dans AI Overviews et AI Mode. Aucune case à cocher pour l'activer, et aucune pour s'en exclure — voici ce qui est réellement documenté.</p>
+      <p class="sub-byline">
+        <span>Johan Simonneau</span>
+        <span>·</span>
+        <span>6 décembre 2026</span>
+        <span>·</span>
+        <span>5 min de lecture</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="sub-cover">
+    <div class="container">
+      <img src="assets/img/blog-google-ads-ai-overviews-ai-mode-decembre-2026-hero.webp" alt="Google Ads dans AI Overviews et AI Mode : les mots clés exact et expression deviennent éligibles début décembre 2026" width="1200" height="630" loading="eager">
+    </div>
+  </section>
+
+  <section class="sub-article">
+    <div class="container sub-article-inner">
+
+<p>Le 4 décembre 2026, Search Engine Roundtable a repéré une mise à jour de la page d'aide Google Ads consacrée aux annonces dans les expériences propulsées par l'IA de la Recherche (support.google.com/google-ads/answer/18826097). La documentation précise désormais explicitement que les mots clés en requête exacte et en expression sur Search sont éligibles aux annonces diffusées dans AI Overviews et AI Mode — un point qui n'était pas formulé aussi clairement jusque-là.</p>
+
+<h2>Ce qui vient de changer dans la documentation Google Ads</h2>
+
+<p>La page d'aide indique, telle que citée par Search Engine Roundtable&nbsp;: «&nbsp;Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial intent&nbsp;» (les mots clés en requête exacte et en expression sur Search sont éligibles lorsque la requête de l'utilisateur exprime une intention commerciale directe). La même page précise que ces mots clés «&nbsp;aren't eligible for contextual matching on broader exploratory questions&nbsp;» (ne sont pas éligibles au rapprochement contextuel sur des questions exploratoires plus larges). Autrement dit&nbsp;: la requête exacte reste utile pour capter une intention d'achat précise, mais elle ne couvre pas les formulations plus ouvertes qu'un utilisateur peut taper dans AI Mode.</p>
+
+<h2>Les mots clés concernés, et ceux qui ne le sont pas</h2>
+
+<p>Le point notable de cette mise à jour&nbsp;: la documentation ne mentionne ni la requête large, ni Performance Max, ni AI Max comme condition pour apparaître dans ces emplacements — contrairement à une idée reçue qui voudrait que seuls les formats les plus automatisés de Google Ads soient concernés par les nouveaux emplacements IA. Pour une campagne Search classique construite en requête exacte ou en expression, l'éligibilité ne dépend donc pas d'un changement de stratégie d'enchères ou de type de campagne.</p>
+
+<h2>Pourquoi vous ne pouvez pas l'activer (ni le désactiver) vous-même</h2>
+
+<p>Selon les déclarations attribuées à Shashi Thakur, vice-président et directeur général de Google Search Ads (rapportées par Unite.ai), les campagnes Search, Shopping et Performance Max existantes sont automatiquement éligibles à l'enchère Google Ads classique qui alimente ces emplacements. Il n'existe pas de paramètre pour cibler une annonce exclusivement sur AI Overviews ou AI Mode, ni pour l'en exclure indépendamment du reste de la Recherche&nbsp;: c'est la même enchère qui décide, à l'intérieur du même compte, sans levier de ciblage séparé pour ces surfaces.</p>
+
+<h2>Dans quels pays, et avec quelles limites</h2>
+
+<p>La documentation Google Ads consultée début décembre 2026 liste douze pays où ces annonces sont actives&nbsp;: Australie, Canada, Inde, Indonésie, Kenya, Malaisie, Nouvelle-Zélande, Nigeria, Pakistan, Philippines, Singapour et États-Unis — avec deux précisions notables&nbsp;: l'Indonésie est couverte uniquement pour AI Overviews, et le Pakistan uniquement pour les annonces texte. La France ne figure pas dans cette liste à ce stade&nbsp;: pour un compte Google Ads géré en France, ce changement de documentation reste donc, pour l'instant, surtout une anticipation de ce qui arrivera plus tard sur ce marché.</p>
+
+<h2>Ce qu'il faut vérifier dans votre compte cette semaine</h2>
+
+<ul>
+  <li><strong>Vérifier la couverture géographique de vos campagnes</strong>&nbsp;: si une partie de votre budget cible un des douze pays listés, cette mise à jour vous concerne déjà, même avec un compte principalement français.</li>
+  <li><strong>Relire vos mots clés exact et expression</strong> sur les requêtes à forte intention commerciale&nbsp;: ce sont eux que la documentation désigne comme éligibles, pas les campagnes automatisées.</li>
+  <li><strong>Ne pas chercher de case à cocher</strong>&nbsp;: aucune option de ciblage ou d'exclusion spécifique à AI Overviews / AI Mode n'est documentée à ce jour.</li>
+  <li><strong>Surveiller les rapports par type d'emplacement</strong> dans les mois qui viennent&nbsp;: si Google introduit un rapport de performance détaillé par surface (Search classique vs AI Overviews vs AI Mode), ce sera la prochaine donnée utile à suivre pour ajuster les enchères.</li>
+</ul>
+
+<h2>FAQ</h2>
+
+<div class="sub-faq">
+  <details>
+    <summary>Qu'est-ce qui a changé début décembre 2026 sur les annonces dans AI Overviews et AI Mode ?</summary>
+    <p>Google a mis à jour sa page d'aide Google Ads sur les annonces dans les expériences IA de la recherche : les mots clés en requête exacte et en expression sur Search sont désormais documentés comme éligibles aux annonces dans AI Overviews et AI Mode, dès lors que la requête de l'utilisateur exprime une intention commerciale directe. Le changement a été repéré et daté du 4 décembre 2026 par Search Engine Roundtable, qui cite la documentation Google Ads elle-même.</p>
+  </details>
+  <details>
+    <summary>Faut-il activer une option spécifique pour apparaître dans AI Overviews ou AI Mode ?</summary>
+    <p>Non. Selon Google, les campagnes Search, Shopping et Performance Max existantes sont automatiquement éligibles via l'enchère Google Ads classique, sans paramètre à activer. À l'inverse, il n'existe pas non plus d'option pour cibler ces emplacements exclusivement, ni pour s'en exclure indépendamment du reste de la Recherche.</p>
+  </details>
+  <details>
+    <summary>Dans quels pays ces annonces sont-elles disponibles ?</summary>
+    <p>D'après la documentation Google Ads consultée début décembre 2026, douze pays sont listés : Australie, Canada, Inde, Indonésie (AI Overviews uniquement), Kenya, Malaisie, Nouvelle-Zélande, Nigeria, Pakistan (annonces texte uniquement), Philippines, Singapour et États-Unis.</p>
+  </details>
+</div>
+
+      <div class="sub-cta">
+        <h3>Un compte Google Ads à auditer face à ces nouveaux emplacements ?</h3>
+        <div class="sub-cta-actions">
+          <a href="#" class="js-mailto btn btn-primary" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">Auditer mon compte Google Ads</a>
+          <span class="sub-cta-mail"><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></span>
+        </div>
+        <p class="sub-cta-link">Pour aller plus loin, voir la page <a href="/sea">SEA</a>, et l'article <a href="/google-ai-mode-france-2026">Google AI Mode arrive en France : ce que ça change pour votre visibilité</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sub-pillar-band">
+    <div class="container sub-pillar-band-inner">
+      <p>Pour continuer sur ce sujet.</p>
+      <div class="sub-pillar-band-links">
+      <a href="/sea">SEA →</a>
+      <a href="/performance-max-boite-noire-publicitaire">Performance Max : boîte noire publicitaire →</a>
+      <a href="/geo">GEO →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo">
+        <img src="assets/img/logo-js-white.webp" alt="Johan Simonneau" width="36" height="36" class="logo-img" loading="lazy">
+      </a>
+      <p>Johan Simonneau · Consultant Traffic Management & Acquisition basé à Chambéry.</p>
+      <p>8+ ans d'expertise en acquisition B2B et B2C pour générer du revenu pour votre entreprise.</p>
+      <p class="footer-cities">Consultant marketing &amp; growth à <a href="/consultant-marketing-digital-chambery">Chambéry</a>, <a href="/consultant-marketing-digital-aix-les-bains">Aix-les-Bains</a>, <a href="/consultant-marketing-digital-lyon">Lyon</a>, <a href="/consultant-marketing-digital-annecy">Annecy</a>, <a href="/consultant-marketing-digital-grenoble">Grenoble</a>, <a href="/consultant-marketing-digital-geneve">Genève</a> et <a href="/consultant-marketing-digital-paris">Paris</a>.</p>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Services</p>
+      <ul>
+        <li><a href="/sea">SEA</a></li>
+        <li><a href="/sma">SMA</a></li>
+        <li><a href="/seo">SEO</a></li>
+        <li><a href="/geo">GEO</a></li>
+        <li><a href="/mobile-marketing">Mobile Marketing</a></li>
+        <li><a href="/analytics">Analytics</a></li>
+        <li><a href="/cro">CRO</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Navigation</p>
+      <ul>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li><a href="/diagnostic">Diagnostic gratuit</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/sim-lab">SIM Lab</a></li>
+        <li><a href="/comment-je-travaille">Comment je travaille</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <p class="footer-heading">Contact</p>
+      <ul>
+        <li><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/johansimonneau/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2026 Johan Simonneau. Tous droits réservés.</p>
+    <nav class="footer-legal" aria-label="Mentions légales">
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/politique-de-confidentialite">Politique de confidentialité</a>
+      <a href="/cgp">CGP</a>
+      <a href="#" id="cookieManage">Gérer mes cookies</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+<script src="cookie-consent.js" defer></script>
+<script src="utm-tracking.js" defer></script>
+<script src="impact-semrush.js" defer></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
