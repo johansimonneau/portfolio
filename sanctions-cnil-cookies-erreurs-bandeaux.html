@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Consent Mode : refus par défaut tant que l'utilisateur n'a pas choisi -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'analytics_storage': 'denied',
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied'
+});
+(function() {
+  var consent = localStorage.getItem('cookie_consent');
+  if (consent === 'accepted') {
+    gtag('consent', 'update', { 'analytics_storage': 'granted' });
+  }
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bandeaux cookies : ce que les sanctions CNIL de 2025-2026 révèlent sur les erreurs qui coûtent cher | Blog — Johan Simonneau</title>
+<meta name="description" content="325 M€ pour Google, 7 M€ pour Fnac Darty, 38 sanctions simplifiées en cinq mois : les décisions publiques de la CNIL en 2025-2026 dessinent une liste précise des erreurs de bandeau cookie qui coûtent le plus cher. La checklist à vérifier sur le vôtre.">
+
+<link rel="canonical" href="https://www.johansimonneau.fr/sanctions-cnil-cookies-erreurs-bandeaux">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bandeaux cookies : ce que les sanctions CNIL de 2025-2026 révèlent sur les erreurs qui coûtent cher">
+<meta property="og:description" content="325 M€ pour Google, 7 M€ pour Fnac Darty, 38 sanctions simplifiées en cinq mois : les décisions publiques de la CNIL en 2025-2026 dessinent une liste précise des erreurs de bandeau cookie qui coûtent le plus cher. La checklist à vérifier sur le vôtre.">
+<meta property="og:url" content="https://www.johansimonneau.fr/sanctions-cnil-cookies-erreurs-bandeaux">
+<meta property="og:image" content="https://www.johansimonneau.fr/assets/img/blog-sanctions-cnil-cookies-erreurs-bandeaux-hero.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.johansimonneau.fr/assets/img/blog-sanctions-cnil-cookies-erreurs-bandeaux-hero.png">
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<link rel="preload" href="assets/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.johansimonneau.fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.johansimonneau.fr/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Bandeaux cookies : ce que les sanctions CNIL de 2025-2026 révèlent sur les erreurs qui coûtent cher", "item": "https://www.johansimonneau.fr/sanctions-cnil-cookies-erreurs-bandeaux" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Bandeaux cookies : ce que les sanctions CNIL de 2025-2026 révèlent sur les erreurs qui coûtent cher",
+      "image": "https://www.johansimonneau.fr/assets/img/blog-sanctions-cnil-cookies-erreurs-bandeaux-hero.png",
+      "author": {
+        "@type": "Person",
+        "name": "Johan Simonneau",
+        "url": "https://www.johansimonneau.fr"
+      },
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "description": "325 M€ pour Google, 7 M€ pour Fnac Darty, 38 sanctions simplifiées en cinq mois : les décisions publiques de la CNIL en 2025-2026 dessinent une liste précise des erreurs de bandeau cookie qui coûtent le plus cher. La checklist à vérifier sur le vôtre.",
+      "mainEntityOfPage": "https://www.johansimonneau.fr/sanctions-cnil-cookies-erreurs-bandeaux"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quelle est la sanction CNIL la plus importante sur les cookies à ce jour ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "325 millions d'euros infligés à Google (200 M€ pour Google LLC, 125 M€ pour Google Ireland Limited), annoncés le 3 septembre 2025. La CNIL a jugé que le consentement aux cookies de publicité personnalisée n'était ni libre (refuser plus difficile qu'accepter, jusqu'en octobre 2023) ni éclairé (rien n'indiquait que l'accès au service en dépendait), sur un manquement concernant plus de 74 millions de comptes en France."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles sont les erreurs de bandeau cookie que la CNIL sanctionne le plus souvent en procédure simplifiée ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "D'après le bilan publié par la CNIL le 17 novembre 2026 sur 38 sanctions prononcées entre juin et octobre 2026, deux motifs reviennent : des bandeaux qui n'informent pas complètement (finalités, responsable du traitement, modalités de refus ou de retrait du consentement non précisées), et des cookies déposés avant toute action de l'utilisateur ou après qu'il a refusé — notamment des cookies publicitaires."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Une sanction récente concerne-t-elle une application mobile plutôt qu'un site web ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Le 22 octobre 2026, la CNIL a sanctionné Fnac Darty Participations et Services et Fnac Direct à hauteur de 7 millions d'euros au total pour un traceur déployé dans leur application mobile sans le consentement de l'utilisateur, qui collectait l'historique de navigation pour alimenter des recommandations produit et entraîner l'algorithme de recommandation."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PTBVL88D"
+height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo">
+      <img src="assets/img/logo-js.png" alt="Johan Simonneau" width="36" height="36" class="logo-img">
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li class="has-megamenu">
+          <button class="services-trigger" id="servicesTrigger" aria-expanded="false" aria-controls="servicesMenu">
+            Services
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="services-menu" id="servicesMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Acquisition</p>
+                <a href="/sea" class="services-menu-item">
+                  <span class="services-menu-item-title">SEA</span>
+                  <span class="services-menu-item-desc">Google Ads Search, Shopping, Display, YouTube.</span>
+                </a>
+                <a href="/sma" class="services-menu-item">
+                  <span class="services-menu-item-title">SMA</span>
+                  <span class="services-menu-item-desc">Meta Ads, TikTok Ads, LinkedIn Ads, UGC.</span>
+                </a>
+                <a href="/mobile-marketing" class="services-menu-item">
+                  <span class="services-menu-item-title">Mobile Marketing</span>
+                  <span class="services-menu-item-desc">ASO, Apple Search Ads, tracking mobile.</span>
+                </a>
+              </div>
+
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Visibilité &amp; performance</p>
+                <a href="/seo" class="services-menu-item">
+                  <span class="services-menu-item-title">SEO</span>
+                  <span class="services-menu-item-desc">Audit technique, cocons sémantiques, netlinking.</span>
+                </a>
+                <a href="/geo" class="services-menu-item">
+                  <span class="services-menu-item-title">GEO</span>
+                  <span class="services-menu-item-desc">Visibilité dans les réponses ChatGPT, Claude, Perplexity.</span>
+                </a>
+                <a href="/analytics" class="services-menu-item">
+                  <span class="services-menu-item-title">Analytics</span>
+                  <span class="services-menu-item-desc">GA4, GTM, Conversion API, tableaux de bord.</span>
+                </a>
+                <a href="/cro" class="services-menu-item">
+                  <span class="services-menu-item-title">CRO</span>
+                  <span class="services-menu-item-desc">A/B testing, optimisation de funnel et de pages.</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="services-menu-footer">
+              <p>Une question sur l'un de ces leviers&nbsp;?</p>
+              <a href="/#contact" class="btn btn-primary services-menu-cta">Contactez-moi</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/ressources">Ressources</a></li>
+        <li><a href="/barometre-ia-growth-marketing" class="nav-baro-link">Baromètre IA</a></li>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li class="has-megamenu lang-switch">
+          <button class="services-trigger" id="langTrigger" aria-expanded="false" aria-controls="langMenu">
+            <span class="lang-flag" aria-hidden="true">🇫🇷</span> FR
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="services-menu services-menu--single" id="langMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <a href="/en" class="services-menu-item" hreflang="en" lang="en">
+                  <span class="services-menu-item-title"><span class="lang-flag" aria-hidden="true">🇬🇧</span> English</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="/#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="sub-breadcrumb" aria-label="Fil d'Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="/">Accueil</a></li>
+      <li class="sep">/</li>
+      <li><a href="/blog">Blog</a></li>
+      <li class="sep">/</li>
+      <li aria-current="page">Sanctions CNIL cookies</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="sub-header">
+    <div class="container sub-header-inner">
+      <a href="/blog" class="sub-pillar-tag">Blog</a>
+      <h1>Bandeaux cookies : ce que les sanctions CNIL de 2025-2026 révèlent sur les erreurs qui coûtent cher</h1>
+      <p class="sub-hook">Plutôt que de deviner ce que la CNIL tolère, ses propres décisions publiées en 2025 et 2026 donnent une liste précise des erreurs sanctionnées — du bandeau mal formulé à 302&nbsp;800&nbsp;€ pour 38 sites jusqu'au consentement jugé « non libre » qui a coûté 325&nbsp;millions d'euros à Google.</p>
+      <p class="sub-byline">
+        <span>Johan Simonneau</span>
+        <span>·</span>
+        <span>6 décembre 2026</span>
+        <span>·</span>
+        <span>6 min de lecture</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="sub-cover">
+    <div class="container">
+      <img src="assets/img/blog-sanctions-cnil-cookies-erreurs-bandeaux-hero.webp" alt="Sanctions CNIL cookies 2025-2026 : 325 millions d'euros pour Google, 7 millions pour Fnac Darty" width="1200" height="630" loading="eager">
+    </div>
+  </section>
+
+  <section class="sub-article">
+    <div class="container sub-article-inner">
+
+<p>La CNIL ne communique pas une doctrine abstraite sur les cookies&nbsp;: elle publie des décisions de sanction, avec des montants, des dates et — hors procédure simplifiée — le nom de l'organisation concernée. Ces décisions forment, prises ensemble, une liste concrète des erreurs qui coûtent le plus cher, bien plus précise qu'un texte de recommandation générale.</p>
+
+<h2>Le consentement « pas libre » : ce que la CNIL a reproché à Google (325&nbsp;M€)</h2>
+
+<p>Le 3&nbsp;septembre 2025, la CNIL a annoncé une sanction de 325&nbsp;millions d'euros à l'encontre de Google, répartie en deux amendes&nbsp;: 200&nbsp;M€ pour Google LLC et 125&nbsp;M€ pour Google Ireland Limited. Deux manquements distincts sont visés. D'une part, l'affichage de publicités insérées entre les e-mails dans les onglets «&nbsp;Promotions&nbsp;» et «&nbsp;Réseaux sociaux&nbsp;» de Gmail sans consentement, en infraction avec l'article L.34-5 du Code des postes et des communications électroniques. D'autre part, et c'est le point le plus instructif pour un bandeau cookie classique&nbsp;: la CNIL a jugé que, jusqu'en octobre 2023, le consentement aux cookies de publicité personnalisée n'était pas «&nbsp;libre&nbsp;», car refuser était plus difficile qu'accepter, et pas «&nbsp;éclairé&nbsp;» non plus, car rien n'indiquait à l'utilisateur que l'accès au service dépendait du dépôt de ces traceurs. Un bouton de refus équivalent à celui d'acceptation a bien été ajouté en octobre 2023, mais la CNIL a estimé que le défaut d'information, lui, persistait. Le manquement concernait plus de 74&nbsp;millions de comptes en France, et la CNIL a retenu comme facteur aggravant le fait que Google avait déjà été sanctionné sur des manquements liés aux cookies en 2020 et 2021.</p>
+
+<h2>Le tracker sans consentement : ce que la CNIL a reproché à Fnac Darty (7&nbsp;M€, 2026)</h2>
+
+<p>Le 22&nbsp;octobre 2026, la CNIL a sanctionné Fnac Darty Participations et Services (6&nbsp;M€) et Fnac Direct (1&nbsp;M€) pour un manquement situé non pas sur un site web, mais dans une application mobile. Le traceur en cause collectait l'historique de navigation de l'utilisateur pour alimenter des recommandations produit et entraîner l'algorithme de recommandation, en envoyant à un domaine tiers des requêtes contenant un identifiant utilisateur et des données d'activité — alors que l'utilisateur avait refusé ce suivi. La CNIL a retenu une violation de l'article 82 de la loi Informatique et Libertés, sur un dossier ouvert à la suite d'une plainte de l'association NOYB et d'un contrôle mené en mars 2024. Au-delà de l'amende, la CNIL a assorti sa décision d'une injonction avec astreinte de 10&nbsp;000&nbsp;€ par jour de retard si l'entreprise ne démontre pas, dans le mois suivant la notification, la mise en place d'un outil de recueil du consentement conforme.</p>
+
+<h2>Les manquements plus discrets : ce que montrent le bilan 2025 et les sanctions simplifiées de 2026</h2>
+
+<p>Les très grosses amendes ne sont pas représentatives du volume réel de décisions. Le bilan annuel publié par la CNIL le 9&nbsp;février 2026 recense, pour 2025&nbsp;: 259&nbsp;décisions au total, dont 83&nbsp;sanctions et 143&nbsp;mises en demeure, pour 486&nbsp;839&nbsp;500&nbsp;€ d'amendes cumulées. Les cookies y figurent comme l'un des motifs principaux&nbsp;: 21&nbsp;organisations ont été sanctionnées pour des manquements sur les traceurs — dépôt sans consentement, information insuffisante, ou non-respect du refus ou du retrait du consentement.</p>
+
+<p>Plus révélateur encore pour un site de taille courante&nbsp;: le bilan publié le 17&nbsp;novembre 2026 sur la procédure simplifiée (plafonnée à 20&nbsp;000&nbsp;€ par organisation, sans publication du nom des entreprises sanctionnées) recense 38&nbsp;sanctions prononcées entre juin et octobre 2026, pour 302&nbsp;800&nbsp;€ au total — dont 23 faisant suite à une plainte, et une douzaine issues spécifiquement d'investigations sur les cookies. Deux motifs reviennent dans ce lot&nbsp;: des bandeaux qui n'informent pas complètement sur les finalités, le responsable du traitement, ou «&nbsp;la manière de refuser ou de retirer son consentement&nbsp;»&nbsp;; et des cookies — notamment publicitaires — déposés avant toute action de l'utilisateur, ou maintenus après qu'il a exprimé son refus.</p>
+
+<h2>La checklist à vérifier sur votre propre bandeau</h2>
+
+<ul>
+  <li><strong>Le refus est-il aussi simple que l'acceptation</strong>, en un seul clic, sans parcours supplémentaire pour accéder au bouton de refus&nbsp;? (motif retenu contre Google jusqu'en octobre 2023)</li>
+  <li><strong>Le bandeau précise-t-il les finalités, le responsable du traitement, et la manière de refuser ou de retirer son consentement</strong>&nbsp;? (motif cité explicitement dans le bilan des sanctions simplifiées de novembre 2026)</li>
+  <li><strong>Aucun cookie non essentiel ne se dépose-t-il avant que l'utilisateur ait fait un choix</strong>&nbsp;? Un test simple&nbsp;: vider les cookies, recharger la page sans interagir avec le bandeau, et vérifier ce qui a été déposé entre-temps.</li>
+  <li><strong>Un refus est-il bien respecté dans la durée</strong>, y compris dans une application mobile si vous en avez une&nbsp;? Le dossier Fnac Darty porte précisément sur un traceur actif après refus, pas sur un bandeau absent.</li>
+  <li><strong>Les données envoyées à des domaines tiers sont-elles strictement nécessaires</strong>, et couvertes par le périmètre réellement consenti par l'utilisateur&nbsp;?</li>
+</ul>
+
+<h2>FAQ</h2>
+
+<div class="sub-faq">
+  <details>
+    <summary>Quelle est la sanction CNIL la plus importante sur les cookies à ce jour ?</summary>
+    <p>325 millions d'euros infligés à Google (200 M€ pour Google LLC, 125 M€ pour Google Ireland Limited), annoncés le 3 septembre 2025. La CNIL a jugé que le consentement aux cookies de publicité personnalisée n'était ni libre (refuser plus difficile qu'accepter, jusqu'en octobre 2023) ni éclairé (rien n'indiquait que l'accès au service en dépendait), sur un manquement concernant plus de 74 millions de comptes en France.</p>
+  </details>
+  <details>
+    <summary>Quelles sont les erreurs de bandeau cookie que la CNIL sanctionne le plus souvent en procédure simplifiée ?</summary>
+    <p>D'après le bilan publié par la CNIL le 17 novembre 2026 sur 38 sanctions prononcées entre juin et octobre 2026, deux motifs reviennent : des bandeaux qui n'informent pas complètement (finalités, responsable du traitement, modalités de refus ou de retrait du consentement non précisées), et des cookies déposés avant toute action de l'utilisateur ou après qu'il a refusé — notamment des cookies publicitaires.</p>
+  </details>
+  <details>
+    <summary>Une sanction récente concerne-t-elle une application mobile plutôt qu'un site web ?</summary>
+    <p>Oui. Le 22 octobre 2026, la CNIL a sanctionné Fnac Darty Participations et Services et Fnac Direct à hauteur de 7 millions d'euros au total pour un traceur déployé dans leur application mobile sans le consentement de l'utilisateur, qui collectait l'historique de navigation pour alimenter des recommandations produit et entraîner l'algorithme de recommandation.</p>
+  </details>
+</div>
+
+      <div class="sub-cta">
+        <h3>Un bandeau cookie ou un tracking mobile à faire auditer avant qu'il ne pose problème ?</h3>
+        <div class="sub-cta-actions">
+          <a href="#" class="js-mailto btn btn-primary" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">Auditer mon consentement cookies</a>
+          <span class="sub-cta-mail"><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></span>
+        </div>
+        <p class="sub-cta-link">Pour aller plus loin, voir la page <a href="/analytics">Analytics</a>, et l'article <a href="/consent-mode-v2-erreurs-configuration">Consent Mode v2 : ce qui casse vraiment vos données si mal configuré</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sub-pillar-band">
+    <div class="container sub-pillar-band-inner">
+      <p>Pour continuer sur ce sujet.</p>
+      <div class="sub-pillar-band-links">
+      <a href="/analytics">Analytics →</a>
+      <a href="/rgpd-marketing-digital-tracking-2026">Ce que le RGPD autorise vraiment en 2026 →</a>
+      <a href="/consent-mode-v2-erreurs-configuration">Consent Mode v2 →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo">
+        <img src="assets/img/logo-js-white.webp" alt="Johan Simonneau" width="36" height="36" class="logo-img" loading="lazy">
+      </a>
+      <p>Johan Simonneau · Consultant Traffic Management & Acquisition basé à Chambéry.</p>
+      <p>8+ ans d'expertise en acquisition B2B et B2C pour générer du revenu pour votre entreprise.</p>
+      <p class="footer-cities">Consultant marketing &amp; growth à <a href="/consultant-marketing-digital-chambery">Chambéry</a>, <a href="/consultant-marketing-digital-aix-les-bains">Aix-les-Bains</a>, <a href="/consultant-marketing-digital-lyon">Lyon</a>, <a href="/consultant-marketing-digital-annecy">Annecy</a>, <a href="/consultant-marketing-digital-grenoble">Grenoble</a>, <a href="/consultant-marketing-digital-geneve">Genève</a> et <a href="/consultant-marketing-digital-paris">Paris</a>.</p>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Services</p>
+      <ul>
+        <li><a href="/sea">SEA</a></li>
+        <li><a href="/sma">SMA</a></li>
+        <li><a href="/seo">SEO</a></li>
+        <li><a href="/geo">GEO</a></li>
+        <li><a href="/mobile-marketing">Mobile Marketing</a></li>
+        <li><a href="/analytics">Analytics</a></li>
+        <li><a href="/cro">CRO</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Navigation</p>
+      <ul>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li><a href="/diagnostic">Diagnostic gratuit</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/sim-lab">SIM Lab</a></li>
+        <li><a href="/comment-je-travaille">Comment je travaille</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <p class="footer-heading">Contact</p>
+      <ul>
+        <li><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/johansimonneau/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2026 Johan Simonneau. Tous droits réservés.</p>
+    <nav class="footer-legal" aria-label="Mentions légales">
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/politique-de-confidentialite">Politique de confidentialité</a>
+      <a href="/cgp">CGP</a>
+      <a href="#" id="cookieManage">Gérer mes cookies</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+<script src="cookie-consent.js" defer></script>
+<script src="utm-tracking.js" defer></script>
+<script src="impact-semrush.js" defer></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
