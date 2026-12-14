@@ -752,7 +752,7 @@
   </url>
   <url>
     <loc>https://www.johansimonneau.fr/consultant-marketing-digital-aix-les-bains</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1269,6 +1269,12 @@
   <url>
     <loc>https://www.johansimonneau.fr/paris-licornes-chiffres-debat-attribution-marketing</loc>
     <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.johansimonneau.fr/aix-les-bains-thermalisme-reservations-frequentation-marketing</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
