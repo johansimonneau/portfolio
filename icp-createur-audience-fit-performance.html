@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Consent Mode : refus par défaut tant que l'utilisateur n'a pas choisi -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'analytics_storage': 'denied',
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied'
+});
+(function() {
+  var consent = localStorage.getItem('cookie_consent');
+  if (consent === 'accepted') {
+    gtag('consent', 'update', { 'analytics_storage': 'granted' });
+  }
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Construire un ICP créateur comme un ICP client | Blog — Johan Simonneau</title>
+<meta name="description" content="Les équipes growth savent construire un ICP client. Peu appliquent la même rigueur à la sélection de leurs créateurs, et continuent de choisir sur un seul critère : la taille d'audience. Les critères qui comptent vraiment.">
+
+<link rel="canonical" href="https://www.johansimonneau.fr/icp-createur-audience-fit-performance">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Construire un ICP créateur comme un ICP client">
+<meta property="og:description" content="Les équipes growth savent construire un ICP client. Peu appliquent la même rigueur à la sélection de leurs créateurs, et continuent de choisir sur un seul critère : la taille d'audience. Les critères qui comptent vraiment.">
+<meta property="og:url" content="https://www.johansimonneau.fr/icp-createur-audience-fit-performance">
+<meta property="og:image" content="https://www.johansimonneau.fr/assets/img/blog-icp-createur-audience-fit-performance-hero.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.johansimonneau.fr/assets/img/blog-icp-createur-audience-fit-performance-hero.png">
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<link rel="preload" href="assets/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.johansimonneau.fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.johansimonneau.fr/blog" },
+        { "@type": "ListItem", "position": 3, "name": "ICP créateur", "item": "https://www.johansimonneau.fr/icp-createur-audience-fit-performance" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Construire un ICP créateur comme un ICP client",
+      "image": "https://www.johansimonneau.fr/assets/img/blog-icp-createur-audience-fit-performance-hero.png",
+      "author": {
+        "@type": "Person",
+        "name": "Johan Simonneau",
+        "url": "https://www.johansimonneau.fr"
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "description": "Les équipes growth savent construire un ICP client. Peu appliquent la même rigueur à la sélection de leurs créateurs, et continuent de choisir sur un seul critère : la taille d'audience. Les critères qui comptent vraiment.",
+      "mainEntityOfPage": "https://www.johansimonneau.fr/icp-createur-audience-fit-performance"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Faut-il refuser un créateur avec peu d'abonnés mais une audience ultra qualifiée ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, c'est souvent le meilleur cas de figure. Les données disponibles sur le sujet vont dans ce sens : une audience plus restreinte mais plus engagée convertit en général mieux qu'une large audience diffuse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment mesurer la performance passée d'un créateur avant de travailler avec lui ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En demandant des captures d'écran ou des insights de posts comparables déjà publiés, ou à défaut en testant une première collaboration à petite échelle avant de s'engager sur un volume plus important."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Un ICP créateur doit-il être figé ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Comme un ICP client, il se révise à mesure que les campagnes tournent et que de nouveaux signaux de performance apparaissent."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PTBVL88D"
+height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo">
+      <img src="assets/img/logo-js.png" alt="Johan Simonneau" width="36" height="36" class="logo-img">
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li class="has-megamenu">
+          <button class="services-trigger" id="servicesTrigger" aria-expanded="false" aria-controls="servicesMenu">
+            Services
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="services-menu" id="servicesMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Acquisition</p>
+                <a href="/sea" class="services-menu-item">
+                  <span class="services-menu-item-title">SEA</span>
+                  <span class="services-menu-item-desc">Google Ads Search, Shopping, Display, YouTube.</span>
+                </a>
+                <a href="/sma" class="services-menu-item">
+                  <span class="services-menu-item-title">SMA</span>
+                  <span class="services-menu-item-desc">Meta Ads, TikTok Ads, LinkedIn Ads, UGC.</span>
+                </a>
+                <a href="/mobile-marketing" class="services-menu-item">
+                  <span class="services-menu-item-title">Mobile Marketing</span>
+                  <span class="services-menu-item-desc">ASO, Apple Search Ads, tracking mobile.</span>
+                </a>
+              </div>
+
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Visibilité &amp; performance</p>
+                <a href="/seo" class="services-menu-item">
+                  <span class="services-menu-item-title">SEO</span>
+                  <span class="services-menu-item-desc">Audit technique, cocons sémantiques, netlinking.</span>
+                </a>
+                <a href="/geo" class="services-menu-item">
+                  <span class="services-menu-item-title">GEO</span>
+                  <span class="services-menu-item-desc">Visibilité dans les réponses ChatGPT, Claude, Perplexity.</span>
+                </a>
+                <a href="/analytics" class="services-menu-item">
+                  <span class="services-menu-item-title">Analytics</span>
+                  <span class="services-menu-item-desc">GA4, GTM, Conversion API, tableaux de bord.</span>
+                </a>
+                <a href="/cro" class="services-menu-item">
+                  <span class="services-menu-item-title">CRO</span>
+                  <span class="services-menu-item-desc">A/B testing, optimisation de funnel et de pages.</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="services-menu-footer">
+              <p>Une question sur l'un de ces leviers&nbsp;?</p>
+              <a href="/#contact" class="btn btn-primary services-menu-cta">Contactez-moi</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/ressources">Ressources</a></li>
+        <li><a href="/barometre-ia-growth-marketing" class="nav-baro-link">Baromètre IA</a></li>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li class="has-megamenu lang-switch">
+          <button class="services-trigger" id="langTrigger" aria-expanded="false" aria-controls="langMenu">
+            <span class="lang-flag" aria-hidden="true">🇫🇷</span> FR
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="services-menu services-menu--single" id="langMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <a href="/en" class="services-menu-item" hreflang="en" lang="en">
+                  <span class="services-menu-item-title"><span class="lang-flag" aria-hidden="true">🇬🇧</span> English</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="/#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="sub-breadcrumb" aria-label="Fil d'Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="/">Accueil</a></li>
+      <li class="sep">/</li>
+      <li><a href="/blog">Blog</a></li>
+      <li class="sep">/</li>
+      <li aria-current="page">ICP créateur</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="sub-header">
+    <div class="container sub-header-inner">
+      <a href="/blog" class="sub-pillar-tag">Blog</a>
+      <h1>Construire un ICP créateur comme un ICP client</h1>
+      <p class="sub-hook">Les équipes growth savent construire un ICP client. Peu appliquent la même rigueur à la sélection de leurs créateurs — et continuent de choisir sur un seul critère : la taille d'audience.</p>
+      <p class="sub-byline">
+        <span>Johan Simonneau</span>
+        <span>·</span>
+        <span>17 décembre 2026</span>
+        <span>·</span>
+        <span>4 min de lecture</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="sub-cover">
+    <div class="container">
+      <img src="assets/img/blog-icp-createur-audience-fit-performance-hero.webp" alt="Construire un ICP créateur comme un ICP client" width="1200" height="630" loading="eager">
+    </div>
+  </section>
+
+  <section class="sub-article">
+    <div class="container sub-article-inner">
+
+<p>Un ICP (Ideal Customer Profile) sert à ne pas vendre à n'importe qui. La même discipline s'applique à la sélection de créateurs, et pour la même raison : travailler avec le mauvais créateur coûte du temps, de l'argent, et parfois de la crédibilité — même quand son nombre d'abonnés impressionne.</p>
+
+<h2>Le réflexe du nombre d'abonnés, et pourquoi il trompe</h2>
+
+<p>La taille d'audience reste le critère le plus utilisé pour choisir un créateur, en grande partie parce que c'est le plus facile à vérifier d'un coup d'œil. C'est aussi le moins fiable : un biais aujourd'hui bien documenté — voir l'article sur <a href="/creator-led-growth-marques-budget-createurs">le ROI comparé des nano-créateurs et des macro-influenceurs</a> — montre que les plus petits comptes génèrent souvent un retour disproportionné, précisément parce que leur relation avec leur audience est plus intime.</p>
+
+<h2>Les critères qui remplacent la taille</h2>
+
+<p>L'adéquation d'audience d'abord : les abonnés du créateur recoupent-ils réellement la cible visée, en démographie et en intention d'achat — pas seulement en centre d'intérêt de surface.</p>
+
+<p>La performance réelle sur des contenus comparables ensuite : impressions, clics, leads générés par des posts similaires, pas seulement un taux d'engagement global qui peut être gonflé par un format viral isolé.</p>
+
+<p>L'adéquation de format : un créateur qui maîtrise déjà un format proche de ce dont vous avez besoin (démo produit, retour d'expérience, débat) produira un meilleur rendu qu'un créateur à qui l'on impose un format inconnu.</p>
+
+<p>La réactivité et la capacité à itérer sur un brief, souvent sous-estimée, alors qu'elle détermine la qualité de la collaboration sur la durée — en particulier pour un programme ambassadeurs plutôt qu'une collaboration ponctuelle (voir <a href="/programme-ambassadeurs-vs-influence-ponctuelle">la différence entre les deux formats</a>).</p>
+
+<h2>Comment le documenter sans usine à gaz</h2>
+
+<p>Une grille simple suffit au départ : une note de 1 à 5 sur l'adéquation d'audience, un chiffre réel de performance passée quand il est disponible, une note de compatibilité de format, une note de réactivité. Pas besoin d'un outil dédié pour commencer — voir à ce sujet <a href="/outil-gestion-programme-createurs-ou-tableur">à quel moment un tableur ne suffit plus</a>.</p>
+
+<p>Mieux vaut tester un petit nombre de créateurs sur cette grille avant de construire un roster complet : l'ICP créateur se précise avec les premiers résultats réels, pas avant.</p>
+
+<h2>Ce qu'il faut retenir</h2>
+
+<p>Un ICP créateur se construit sur l'adéquation d'audience et la performance réelle passée, pas sur la taille d'audience. C'est un changement de réflexe simple, mais qui demande de documenter un minimum avant de signer une collaboration — surtout si elle est amenée à durer.</p>
+
+<h2>FAQ</h2>
+
+<div class="sub-faq">
+  <details>
+    <summary>Faut-il refuser un créateur avec peu d'abonnés mais une audience ultra qualifiée ?</summary>
+    <p>Non, c'est souvent le meilleur cas de figure. Les données disponibles sur le sujet vont dans ce sens : une audience plus restreinte mais plus engagée convertit en général mieux qu'une large audience diffuse.</p>
+  </details>
+  <details>
+    <summary>Comment mesurer la performance passée d'un créateur avant de travailler avec lui ?</summary>
+    <p>En demandant des captures d'écran ou des insights de posts comparables déjà publiés, ou à défaut en testant une première collaboration à petite échelle avant de s'engager sur un volume plus important.</p>
+  </details>
+  <details>
+    <summary>Un ICP créateur doit-il être figé ?</summary>
+    <p>Non. Comme un ICP client, il se révise à mesure que les campagnes tournent et que de nouveaux signaux de performance apparaissent.</p>
+  </details>
+</div>
+
+      <div class="sub-cta">
+        <h3>Envie d'explorer le creator-led growth pour votre marque ou votre activité B2B ?</h3>
+        <div class="sub-cta-actions">
+          <a href="#" class="js-mailto btn btn-primary" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">Échanger sur votre stratégie</a>
+          <span class="sub-cta-mail"><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></span>
+        </div>
+        <p class="sub-cta-link">Pour aller plus loin, voir <a href="/creator-led-growth-mecanique-organique-amplification-outbound">la mécanique creator-led growth en 3 étapes</a>, et l'approche <a href="/sma">SMA</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sub-pillar-band">
+    <div class="container sub-pillar-band-inner">
+      <p>Pour continuer sur ce sujet.</p>
+      <div class="sub-pillar-band-links">
+      <a href="/sma">SMA →</a>
+      <a href="/creator-led-growth-mecanique-organique-amplification-outbound">La mécanique creator-led growth →</a>
+      <a href="/creator-led-growth-marques-budget-createurs">Creator-led growth : les chiffres →</a>
+      <a href="/ressources">Toutes les ressources →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo">
+        <img src="assets/img/logo-js-white.webp" alt="Johan Simonneau" width="36" height="36" class="logo-img" loading="lazy">
+      </a>
+      <p>Johan Simonneau · Consultant Traffic Management &amp; Acquisition basé à Chambéry.</p>
+      <p>8+ ans d'expertise en acquisition B2B et B2C pour générer du revenu pour votre entreprise.</p>
+      <p class="footer-cities">Consultant marketing &amp; growth à <a href="/consultant-marketing-digital-chambery">Chambéry</a>, <a href="/consultant-marketing-digital-aix-les-bains">Aix-les-Bains</a>, <a href="/consultant-marketing-digital-albertville">Albertville</a>, <a href="/consultant-marketing-digital-saint-jean-de-maurienne">Maurienne</a>, <a href="/consultant-marketing-digital-valence">Valence</a>, <a href="/consultant-marketing-digital-lyon">Lyon</a>, <a href="/consultant-marketing-digital-annecy">Annecy</a>, <a href="/consultant-marketing-digital-grenoble">Grenoble</a>, <a href="/consultant-marketing-digital-geneve">Genève</a> et <a href="/consultant-marketing-digital-paris">Paris</a>.</p>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Services</p>
+      <ul>
+        <li><a href="/sea">SEA</a></li>
+        <li><a href="/sma">SMA</a></li>
+        <li><a href="/seo">SEO</a></li>
+        <li><a href="/geo">GEO</a></li>
+        <li><a href="/mobile-marketing">Mobile Marketing</a></li>
+        <li><a href="/analytics">Analytics</a></li>
+        <li><a href="/cro">CRO</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Navigation</p>
+      <ul>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li><a href="/diagnostic">Diagnostic gratuit</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/sim-lab">SIM Lab</a></li>
+        <li><a href="/comment-je-travaille">Comment je travaille</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <p class="footer-heading">Contact</p>
+      <ul>
+        <li><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/johansimonneau/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2026 Johan Simonneau. Tous droits réservés.</p>
+    <nav class="footer-legal" aria-label="Mentions légales">
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/politique-de-confidentialite">Politique de confidentialité</a>
+      <a href="/cgp">CGP</a>
+      <a href="#" id="cookieManage">Gérer mes cookies</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+<script src="cookie-consent.js" defer></script>
+<script src="utm-tracking.js" defer></script>
+<script src="impact-semrush.js" defer></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
