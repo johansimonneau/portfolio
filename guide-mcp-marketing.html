@@ -21,7 +21,7 @@ gtag('consent', 'default', {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Guide MCP Marketing : les connecteurs IA officiels</title>
-<meta name="description" content="Le MCP connecte vos outils marketing à l'IA. Liste vérifiée des serveurs officiels (GA4, Google Ads, Meta Ads, Semrush, HubSpot, Notion) à brancher en sécurité.">
+<meta name="description" content="Le MCP connecte vos outils marketing à l'IA. Liste vérifiée des serveurs officiels (GA4, Google Ads, Meta Ads, Semrush, HubSpot, Klaviyo, Brevo, Notion) à brancher en sécurité.">
 
 <link rel="canonical" href="https://www.johansimonneau.fr/guide-mcp-marketing">
 <meta property="og:type" content="article">
@@ -85,7 +85,7 @@ gtag('consent', 'default', {
         "url": "https://www.johansimonneau.fr/a-propos"
       },
       "datePublished": "2026-09-27",
-      "dateModified": "2026-12-09",
+      "dateModified": "2026-12-17",
       "description": "Liste vérifiée des serveurs MCP officiels pour le marketing : analytics, SEO, publicité, CRM, productivité et design.",
       "mainEntityOfPage": "https://www.johansimonneau.fr/guide-mcp-marketing",
       "publisher": {
@@ -256,7 +256,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
         <span class="dh-tag">Ressources</span>
         <h1>MCP pour le marketing&nbsp;: les connecteurs IA officiels et fiables</h1>
         <p class="dh-hook">Le Model Context Protocol (MCP) connecte vos outils marketing à l'IA. Liste vérifiée des serveurs MCP officiels à connecter en toute sécurité.</p>
-        <p class="dh-updated">Dernière mise à jour&nbsp;: 9 décembre 2026 — liste vérifiée, uniquement des serveurs officiels des éditeurs (sauf mention contraire explicite).</p>
+        <p class="dh-updated">Dernière mise à jour&nbsp;: 17 décembre 2026 — liste vérifiée, uniquement des serveurs officiels des éditeurs (sauf mention contraire explicite).</p>
       </div>
     </section>
 
@@ -271,6 +271,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
           <li><a href="#seo">SEO &amp; intelligence concurrentielle</a></li>
           <li><a href="#ads">Publicité</a></li>
           <li><a href="#crm">CRM &amp; automatisation</a></li>
+          <li><a href="#email">Email &amp; marketing automation</a></li>
           <li><a href="#productivite">Productivité &amp; contenu</a></li>
           <li><a href="#design">Design &amp; création</a></li>
           <li><a href="#code">Code &amp; déploiement</a></li>
@@ -292,6 +293,10 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
           <ul class="card-list">
             <li><strong>Google Analytics (GA4)</strong> — serveur officiel publié par Google, en lecture seule&nbsp;: résumés de comptes, rapports standards, funnels, temps réel. Cas d'usage&nbsp;: demander à Claude d'expliquer une baisse de trafic sans ouvrir GA4. <a href="/connecter-google-analytics-mcp">Comment le connecter →</a> &middot; <a href="https://github.com/googleanalytics/google-analytics-mcp" target="_blank" rel="noopener">dépôt officiel sur GitHub →</a></li>
             <li><strong>Google Search Console</strong> — Google n'a pas encore publié de serveur MCP officiel pour la Search Console à la date de cette page. Plusieurs projets communautaires existent&nbsp;: à auditer vous-même avant de connecter des données de positionnement, comme n'importe quel code tiers non maintenu par l'éditeur. <a href="/connecter-google-search-console-mcp">Le détail →</a></li>
+            <li><strong>Matomo</strong> — plugin MCP officiel à installer sur votre propre instance Matomo (auto-hébergée ou Matomo Cloud), alternative à GA4 pensée pour la conformité RGPD puisque les données restent sur votre infrastructure. <a href="/connecter-matomo-mcp">Comment le connecter →</a> &middot; <a href="https://plugins.matomo.org/McpServer" target="_blank" rel="noopener">plugin officiel →</a></li>
+            <li><strong>Mixpanel</strong> — serveur MCP officiel hébergé par Mixpanel, avec une URL par région de données (US, UE, Inde) à choisir selon où est hébergé votre projet. <a href="/connecter-mixpanel-mcp">Comment le connecter →</a> &middot; <a href="https://docs.mixpanel.com/docs/mcp" target="_blank" rel="noopener">documentation officielle →</a></li>
+            <li><strong>Amplitude</strong> — serveur MCP officiel hébergé par Amplitude, avec une URL dédiée pour les données en résidence UE. <a href="/connecter-amplitude-mcp">Comment le connecter →</a> &middot; <a href="https://amplitude.com/docs/amplitude-ai/amplitude-mcp" target="_blank" rel="noopener">documentation officielle →</a></li>
+            <li><strong>Adobe Analytics</strong> — serveur MCP officiel d'Adobe, actuellement en bêta, pour interroger rapports et composants en langage naturel. <a href="/connecter-adobe-analytics-mcp">Comment le connecter →</a> &middot; <a href="https://developer.adobe.com/analytics-mcp/docs/guides/" target="_blank" rel="noopener">documentation officielle →</a></li>
           </ul>
         </section>
 
@@ -311,6 +316,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
             <li><strong>TikTok Ads</strong> — serveur MCP officiel hébergé par TikTok for Business, avec deux variantes de connexion (outils chargés d'un coup ou progressivement) couvrant à la fois le reporting et la gestion de campagnes. <a href="/connecter-tiktok-ads-mcp">Comment le connecter →</a> &middot; <a href="https://ads.tiktok.com/resources/help/article/about-tiktok-for-business-mcp-server?lang=en" target="_blank" rel="noopener">documentation officielle TikTok →</a></li>
             <li><strong>Microsoft Advertising</strong> — serveur MCP officiel de Microsoft, authentification Microsoft Entra ID, documenté pour Copilot Studio, GitHub Copilot, ChatGPT et Claude. <a href="/connecter-microsoft-advertising-mcp">Comment le connecter →</a> &middot; <a href="https://learn.microsoft.com/en-us/advertising/guides/mcp-setup?view=bingads-13" target="_blank" rel="noopener">documentation officielle Microsoft →</a></li>
             <li><strong>Amazon Ads</strong> — serveur MCP officiel hébergé par Amazon, en open beta depuis février 2026, avec une URL par région (Amérique du Nord, Europe, Extrême-Orient) et une authentification OAuth 2.1 ou par jeton. <a href="/connecter-amazon-ads-mcp">Comment le connecter →</a> &middot; <a href="https://advertising.amazon.com/API/docs/en-us/mcp/mcp-overview" target="_blank" rel="noopener">documentation officielle Amazon →</a></li>
+            <li><strong>Snapchat Ads</strong> — serveur MCP officiel hébergé par Snap, lancé le 3 août 2026, en lecture seule au lancement (l'écriture est annoncée pour une prochaine version). <a href="/connecter-snapchat-ads-mcp">Comment le connecter →</a> &middot; <a href="https://developers.snap.com/marketing-api/Ads-MCP/Introduction" target="_blank" rel="noopener">documentation officielle Snap →</a></li>
           </ul>
         </section>
 
@@ -318,11 +324,21 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
           <h2>5. CRM &amp; automatisation</h2>
           <ul class="card-list">
             <li><strong>HubSpot</strong> — HubSpot publie deux serveurs officiels&nbsp;: un serveur CRM distant (contacts, deals, historique d'échanges) et un serveur développeur pour construire des apps HubSpot. Cas d'usage&nbsp;: interroger l'état d'un deal ou l'historique d'un contact en langage naturel. <a href="/connecter-hubspot-mcp">Comment le connecter →</a> &middot; <a href="https://developers.hubspot.com/ai-tools/mcp" target="_blank" rel="noopener">HubSpot MCP officiel →</a></li>
+            <li><strong>Pipedrive</strong> — connecteur MCP natif, listé directement dans l'annuaire de connecteurs de Claude et ChatGPT depuis 2026 (aucune URL à coller pour ces deux clients). <a href="/connecter-pipedrive-mcp">Comment le connecter →</a> &middot; <a href="https://www.pipedrive.com/en/features/mcp-server" target="_blank" rel="noopener">Pipedrive MCP officiel →</a></li>
+            <li><strong>Salesforce</strong> — serveurs MCP hébergés par Salesforce, en disponibilité générale depuis le 29 avril 2026, activés org par org (pas d'URL globale unique) ; infrastructure générique de la plateforme, pas un connecteur dédié au Marketing Cloud. <a href="/connecter-salesforce-mcp">Comment le connecter →</a> &middot; <a href="https://developer.salesforce.com/docs/platform/hosted-mcp-servers" target="_blank" rel="noopener">documentation officielle Salesforce →</a></li>
+          </ul>
+        </section>
+
+        <section id="email">
+          <h2>6. Email &amp; marketing automation</h2>
+          <ul class="card-list">
+            <li><strong>Klaviyo</strong> — serveur MCP officiel hébergé par Klaviyo, plus de 260 outils pour piloter campagnes email/SMS, flows et segments. <a href="/connecter-klaviyo-mcp">Comment le connecter →</a> &middot; <a href="https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server" target="_blank" rel="noopener">Klaviyo MCP officiel →</a></li>
+            <li><strong>Brevo</strong> — serveur MCP officiel hébergé par Brevo depuis mars 2026, 193 outils couvrant email/SMS/WhatsApp, contacts et CRM commercial, connectable module par module. <a href="/connecter-brevo-mcp">Comment le connecter →</a> &middot; <a href="https://www.brevo.com/blog/best-email-mcp-servers/" target="_blank" rel="noopener">Brevo MCP officiel →</a></li>
           </ul>
         </section>
 
         <section id="productivite">
-          <h2>6. Productivité &amp; contenu</h2>
+          <h2>7. Productivité &amp; contenu</h2>
           <ul class="card-list">
             <li><strong>Notion</strong> — serveur MCP officiel hébergé par Notion (le serveur auto-hébergé historique n'est plus maintenu, privilégiez la version distante). Recherche, lecture et édition de pages en respectant vos permissions existantes. <a href="/connecter-notion-mcp">Comment le connecter →</a> &middot; <a href="https://developers.notion.com/guides/mcp/overview" target="_blank" rel="noopener">Notion MCP officiel →</a></li>
             <li><strong>Slack</strong> — Slack (groupe Salesforce) a publié son propre serveur MCP officiel début 2026, qui remplace l'ancien serveur de référence d'Anthropic — retiré en 2025 après la découverte d'une faille (un message piégé pouvait faire exfiltrer des données via les bots de prévisualisation de liens Slack). Bon rappel&nbsp;: préférez toujours la version officielle la plus récente à un ancien projet abandonné. <a href="/connecter-slack-mcp">Comment le connecter →</a> &middot; <a href="https://slack.com/help/articles/48855576908307-Guide-to-Model-Context-Protocol-in-Slack" target="_blank" rel="noopener">guide officiel Slack MCP →</a></li>
@@ -330,7 +346,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
         </section>
 
         <section id="design">
-          <h2>7. Design &amp; création</h2>
+          <h2>8. Design &amp; création</h2>
           <ul class="card-list">
             <li><strong>Figma</strong> — serveur MCP officiel distant, disponible sur tous les plans, pour donner à un agent IA le contexte d'une maquette (composants, variables, auto-layout) ou écrire directement dans un fichier Figma (une option locale en Dev Mode existe aussi, réservée à des cas d'usage entreprises). <a href="/connecter-figma-mcp">Comment le connecter →</a> &middot; <a href="https://help.figma.com/hc/en-us/articles/35281350665623-Figma-MCP-collection-How-to-set-up-the-Figma-remote-MCP-server" target="_blank" rel="noopener">documentation officielle Figma →</a></li>
             <li><strong>Canva</strong> — serveur MCP officiel hébergé par Canva&nbsp;: recherche, génération, édition et export de designs directement depuis votre assistant IA. <a href="/connecter-canva-mcp">Comment le connecter →</a> &middot; <a href="https://www.canva.dev/docs/apps/mcp/" target="_blank" rel="noopener">Canva MCP officiel →</a></li>
@@ -338,7 +354,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
         </section>
 
         <section id="code">
-          <h2>8. Code &amp; déploiement</h2>
+          <h2>9. Code &amp; déploiement</h2>
           <p>Moins « marketing » au sens strict, mais utile dès que votre site ou vos landing pages sont versionnés&nbsp;:</p>
           <ul class="card-list">
             <li><strong>GitHub</strong> — serveur MCP officiel GitHub&nbsp;: lecture de dépôts, gestion d'issues et de pull requests, suivi des workflows CI/CD, directement en langage naturel. <a href="/connecter-github-mcp">Comment le connecter →</a> &middot; <a href="https://github.com/github/github-mcp-server" target="_blank" rel="noopener">GitHub MCP Server officiel →</a></li>
@@ -346,7 +362,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
         </section>
 
         <section id="securite">
-          <h2>9. Sécurité&nbsp;: ce qu'il faut vérifier avant de connecter un MCP</h2>
+          <h2>10. Sécurité&nbsp;: ce qu'il faut vérifier avant de connecter un MCP</h2>
           <p>Un serveur MCP donne à un agent IA un accès plus ou moins large à vos données ou à vos comptes. Quelques réflexes avant de connecter quoi que ce soit&nbsp;:</p>
           <ul class="card-list">
             <li><strong>Préférez toujours le serveur officiel de l'éditeur</strong> à un projet communautaire non maintenu, surtout pour des données sensibles (CRM, comptes publicitaires, Search Console).</li>
@@ -360,8 +376,8 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
         </section>
 
         <section id="kit">
-          <h2>10. Envie de garder cette liste sous la main&nbsp;?</h2>
-          <p>Retrouvez ces 15 connecteurs sous forme de fichiers prêts à copier-coller (un par connecteur, avec la méthode de connexion exacte)&nbsp;: la <a href="/kit-mcp-marketing">Librairie MCP Marketing</a>, gratuite et sans jargon.</p>
+          <h2>11. Envie de garder cette liste sous la main&nbsp;?</h2>
+          <p>Retrouvez ces 24 connecteurs sous forme de fichiers prêts à copier-coller (un par connecteur, avec la méthode de connexion exacte)&nbsp;: la <a href="/kit-mcp-marketing">Librairie MCP Marketing</a>, gratuite et sans jargon.</p>
         </section>
 
       </div>

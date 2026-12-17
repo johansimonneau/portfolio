@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Consent Mode : refus par défaut tant que l'utilisateur n'a pas choisi -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'analytics_storage': 'denied',
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied'
+});
+(function() {
+  var consent = localStorage.getItem('cookie_consent');
+  if (consent === 'accepted') {
+    gtag('consent', 'update', { 'analytics_storage': 'granted' });
+  }
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connecter Adobe Analytics en MCP à Claude ou ChatGPT | Johan Simonneau</title>
+<meta name="description" content="Connecter le serveur MCP officiel (bêta) d'Adobe Analytics à Claude ou ChatGPT : URL du connecteur, authentification OAuth et lien vers la doc officielle.">
+
+<link rel="canonical" href="https://www.johansimonneau.fr/connecter-adobe-analytics-mcp">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Johan Simonneau">
+<meta property="og:title" content="Connecter Adobe Analytics en MCP à Claude ou ChatGPT">
+<meta property="og:description" content="Comment connecter le serveur MCP officiel (bêta) d'Adobe Analytics : URL du connecteur, authentification, lien vers la doc officielle.">
+<meta property="og:url" content="https://www.johansimonneau.fr/connecter-adobe-analytics-mcp">
+<meta property="og:image" content="https://www.johansimonneau.fr/assets/img/kit-mcp-marketing-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.johansimonneau.fr/assets/img/kit-mcp-marketing-cover.png">
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<link rel="preload" href="assets/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.johansimonneau.fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Librairie MCP Marketing", "item": "https://www.johansimonneau.fr/kit-mcp-marketing" },
+        { "@type": "ListItem", "position": 3, "name": "Adobe Analytics", "item": "https://www.johansimonneau.fr/connecter-adobe-analytics-mcp" }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Connecter Adobe Analytics en MCP à Claude ou ChatGPT",
+      "dateModified": "2026-12-17",
+      "author": { "@type": "Person", "@id": "https://www.johansimonneau.fr/#person", "name": "Johan Simonneau", "url": "https://www.johansimonneau.fr/a-propos" },
+      "description": "Comment connecter le serveur MCP officiel (bêta) d'Adobe Analytics : URL du connecteur, authentification, lien vers la doc officielle.",
+      "mainEntityOfPage": "https://www.johansimonneau.fr/connecter-adobe-analytics-mcp",
+      "publisher": { "@type": "Person", "@id": "https://www.johansimonneau.fr/#person", "name": "Johan Simonneau", "url": "https://www.johansimonneau.fr/" },
+      "image": "https://www.johansimonneau.fr/assets/img/kit-mcp-marketing-cover.png",
+      "inLanguage": "fr-FR",
+      "isPartOf": { "@id": "https://www.johansimonneau.fr/#website" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ce connecteur est-il accessible à tous les comptes Adobe Analytics ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Non, l'accès doit être configuré par votre organisation (voir la page officielle « Set up permissions ») — ce n'est pas automatique pour chaque utilisateur." }
+        },
+        {
+          "@type": "Question",
+          "name": "Existe-t-il un serveur équivalent pour Customer Journey Analytics ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Oui, un serveur MCP séparé (cja-mcp.adobe.io/mcp), à ne pas confondre avec celui d'Adobe Analytics." }
+        },
+        {
+          "@type": "Question",
+          "name": "Le service est-il stable ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Non, Adobe le documente explicitement comme en bêta : les URLs et fonctionnalités peuvent encore évoluer, et la documentation officielle elle-même a montré de légères variations d'un endroit à l'autre — vérifiez l'URL en vigueur sur la page officielle au moment de la connexion." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PTBVL88D"
+height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo">
+      <img src="assets/img/logo-js.png" alt="Johan Simonneau" width="36" height="36" class="logo-img">
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li class="has-megamenu">
+          <button class="services-trigger" id="servicesTrigger" aria-expanded="false" aria-controls="servicesMenu">
+            Services
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="services-menu" id="servicesMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Acquisition</p>
+                <a href="/sea" class="services-menu-item">
+                  <span class="services-menu-item-title">SEA</span>
+                  <span class="services-menu-item-desc">Google Ads Search, Shopping, Display, YouTube.</span>
+                </a>
+                <a href="/sma" class="services-menu-item">
+                  <span class="services-menu-item-title">SMA</span>
+                  <span class="services-menu-item-desc">Meta Ads, TikTok Ads, LinkedIn Ads, UGC.</span>
+                </a>
+                <a href="/mobile-marketing" class="services-menu-item">
+                  <span class="services-menu-item-title">Mobile Marketing</span>
+                  <span class="services-menu-item-desc">ASO, Apple Search Ads, tracking mobile.</span>
+                </a>
+              </div>
+
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Visibilité &amp; performance</p>
+                <a href="/seo" class="services-menu-item">
+                  <span class="services-menu-item-title">SEO</span>
+                  <span class="services-menu-item-desc">Audit technique, cocons sémantiques, netlinking.</span>
+                </a>
+                <a href="/geo" class="services-menu-item">
+                  <span class="services-menu-item-title">GEO</span>
+                  <span class="services-menu-item-desc">Visibilité dans les réponses ChatGPT, Claude, Perplexity.</span>
+                </a>
+                <a href="/analytics" class="services-menu-item">
+                  <span class="services-menu-item-title">Analytics</span>
+                  <span class="services-menu-item-desc">GA4, GTM, Conversion API, tableaux de bord.</span>
+                </a>
+                <a href="/cro" class="services-menu-item">
+                  <span class="services-menu-item-title">CRO</span>
+                  <span class="services-menu-item-desc">A/B testing, optimisation de funnel et de pages.</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="services-menu-footer">
+              <p>Une question sur l'un de ces leviers&nbsp;?</p>
+              <a href="/#contact" class="btn btn-primary services-menu-cta">Contactez-moi</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/ressources">Ressources</a></li>
+        <li><a href="/barometre-ia-growth-marketing" class="nav-baro-link">Baromètre IA</a></li>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li class="has-megamenu lang-switch">
+          <button class="services-trigger" id="langTrigger" aria-expanded="false" aria-controls="langMenu">
+            <span class="lang-flag" aria-hidden="true">🇫🇷</span> FR
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="services-menu services-menu--single" id="langMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <a href="/en" class="services-menu-item" hreflang="en" lang="en">
+                  <span class="services-menu-item-title"><span class="lang-flag" aria-hidden="true">🇬🇧</span> English</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="/#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="sub-breadcrumb" aria-label="Fil d'Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="/">Accueil</a></li>
+      <li class="sep">/</li>
+      <li><a href="/kit-mcp-marketing">Librairie MCP Marketing</a></li>
+      <li class="sep">/</li>
+      <li aria-current="page">Adobe Analytics</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="sub-header">
+    <div class="container sub-header-inner">
+      <a href="/kit-mcp-marketing" class="sub-pillar-tag">Librairie MCP Marketing</a>
+      <h1>Connecter Adobe Analytics en MCP à Claude ou ChatGPT</h1>
+      <p class="sub-hook">Adobe publie un serveur MCP officiel, actuellement en bêta, pour interroger vos rapports et composants Adobe Analytics en langage naturel.</p>
+    </div>
+  </section>
+
+  <section class="sub-article">
+    <div class="container sub-article-inner">
+
+<p>Le serveur MCP officiel d'Adobe Analytics connecte votre assistant IA à vos report suites&nbsp;: dimensions, métriques, segments, rapports classés ou chronologiques.</p>
+
+<h2>Statut &amp; type de connexion</h2>
+<dl class="sub-status">
+  <div><dt>Éditeur</dt><dd>Adobe</dd></div>
+  <div><dt>Statut</dt><dd>Officiel (bêta)</dd></div>
+  <div><dt>Connexion</dt><dd>Distante (URL)</dd></div>
+</dl>
+
+<h2>Comment se connecter</h2>
+<p>URL du serveur Adobe Analytics&nbsp;:</p>
+<pre class="sub-code"><code>https://aa-mcp.adobe.io/mcp</code></pre>
+<p>Un serveur séparé existe pour Customer Journey Analytics&nbsp;:</p>
+<pre class="sub-code"><code>https://cja-mcp.adobe.io/mcp</code></pre>
+<p>Pour Claude&nbsp;: menu Connecteurs de l'application web. Pour ChatGPT&nbsp;: Réglages &gt; Apps (abonnement Plus ou Pro requis). Un flux OAuth serveur à serveur existe aussi pour un usage programmatique sans client conversationnel.</p>
+<p><em>Note&nbsp;: la documentation Adobe a par moments affiché une URL légèrement différente sur une autre page de présentation du service — le service étant en bêta, vérifiez l'URL en vigueur sur la page officielle au moment de votre connexion.</em></p>
+
+<h2>Authentification</h2>
+<p>OAuth, via le client choisi (Claude, ChatGPT, Cursor, Gemini CLI, Copilot Studio), ou des identifiants OAuth serveur à serveur pour une intégration programmatique. L'accès doit être activé pour votre organisation côté Adobe.</p>
+
+<h2>Documentation officielle</h2>
+<p><a href="https://developer.adobe.com/analytics-mcp/docs/guides/" target="_blank" rel="noopener">developer.adobe.com — Analytics MCP, Get started</a></p>
+
+<div class="sub-faq">
+<h2>FAQ</h2>
+  <details>
+    <summary>Ce connecteur est-il accessible à tous les comptes Adobe Analytics ?</summary>
+    <p>Non, l'accès doit être configuré par votre organisation (voir la page officielle « Set up permissions ») — ce n'est pas automatique pour chaque utilisateur.</p>
+  </details>
+  <details>
+    <summary>Existe-t-il un serveur équivalent pour Customer Journey Analytics ?</summary>
+    <p>Oui, un serveur MCP séparé (cja-mcp.adobe.io/mcp), à ne pas confondre avec celui d'Adobe Analytics.</p>
+  </details>
+  <details>
+    <summary>Le service est-il stable ?</summary>
+    <p>Non, Adobe le documente explicitement comme en bêta : les URLs et fonctionnalités peuvent encore évoluer, et la documentation officielle elle-même a montré de légères variations d'un endroit à l'autre — vérifiez l'URL en vigueur sur la page officielle au moment de la connexion.</p>
+  </details>
+</div>
+
+      <div class="sub-cta">
+        <h3>Envie d'avoir les 24 connecteurs sous la main&nbsp;?</h3>
+        <div class="sub-cta-actions">
+          <a href="/kit-mcp-marketing#guideFormSection" class="btn btn-primary">Télécharger la librairie complète</a>
+          <span class="sub-cta-mail"><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></span>
+        </div>
+        <p class="sub-cta-link">Pour aller plus loin, voir la <a href="/guide-mcp-marketing">liste complète des connecteurs MCP marketing</a> et l'approche <a href="/analytics">Analytics</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sub-pillar-band">
+    <div class="container sub-pillar-band-inner">
+      <p>Pour continuer sur ce sujet.</p>
+      <div class="sub-pillar-band-links">
+      <a href="/guide-mcp-marketing">MCP pour le marketing &rarr;</a>
+      <a href="/kit-mcp-marketing">Librairie MCP Marketing &rarr;</a>
+      <a href="/connecter-amplitude-mcp">Amplitude MCP &rarr;</a>
+      <a href="/connecter-google-analytics-mcp">Google Analytics MCP &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo">
+        <img src="assets/img/logo-js-white.webp" alt="Johan Simonneau" width="36" height="36" class="logo-img" loading="lazy">
+      </a>
+      <p>Johan Simonneau · Consultant Traffic Management & Acquisition basé à Chambéry.</p>
+      <p>8+ ans d'expertise en acquisition B2B et B2C pour générer du revenu pour votre entreprise.</p>
+      <p class="footer-cities">Consultant marketing &amp; growth à <a href="/consultant-marketing-digital-chambery">Chambéry</a>, <a href="/consultant-marketing-digital-aix-les-bains">Aix-les-Bains</a>, <a href="/consultant-marketing-digital-albertville">Albertville</a>, <a href="/consultant-marketing-digital-saint-jean-de-maurienne">Maurienne</a>, <a href="/consultant-marketing-digital-valence">Valence</a>, <a href="/consultant-marketing-digital-lyon">Lyon</a>, <a href="/consultant-marketing-digital-annecy">Annecy</a>, <a href="/consultant-marketing-digital-grenoble">Grenoble</a>, <a href="/consultant-marketing-digital-geneve">Genève</a> et <a href="/consultant-marketing-digital-paris">Paris</a>.</p>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Services</p>
+      <ul>
+        <li><a href="/sea">SEA</a></li>
+        <li><a href="/sma">SMA</a></li>
+        <li><a href="/seo">SEO</a></li>
+        <li><a href="/geo">GEO</a></li>
+        <li><a href="/mobile-marketing">Mobile Marketing</a></li>
+        <li><a href="/analytics">Analytics</a></li>
+        <li><a href="/cro">CRO</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Navigation</p>
+      <ul>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li><a href="/diagnostic">Diagnostic gratuit</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/sim-lab">SIM Lab</a></li>
+        <li><a href="/comment-je-travaille">Comment je travaille</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <p class="footer-heading">Contact</p>
+      <ul>
+        <li><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/johansimonneau/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2026 Johan Simonneau. Tous droits réservés.</p>
+    <nav class="footer-legal" aria-label="Mentions légales">
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/politique-de-confidentialite">Politique de confidentialité</a>
+      <a href="/cgp">CGP</a>
+      <a href="#" id="cookieManage">Gérer mes cookies</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+<script src="cookie-consent.js" defer></script>
+<script src="utm-tracking.js" defer></script>
+<script src="impact-semrush.js" defer></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
