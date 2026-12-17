@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Consent Mode : refus par défaut tant que l'utilisateur n'a pas choisi -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'analytics_storage': 'denied',
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied'
+});
+(function() {
+  var consent = localStorage.getItem('cookie_consent');
+  if (consent === 'accepted') {
+    gtag('consent', 'update', { 'analytics_storage': 'granted' });
+  }
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mesurer le ROI du creator-led growth sans se fier au seul Earned Media Value | Blog — Johan Simonneau</title>
+<meta name="description" content="L'Earned Media Value transforme chaque impression en équivalent publicitaire théorique, un chiffre flatteur rarement relié à un euro de revenu réel. Les métriques qui relient vraiment un post créateur à un résultat business.">
+
+<link rel="canonical" href="https://www.johansimonneau.fr/roi-creator-led-growth-au-dela-earned-media-value">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mesurer le ROI du creator-led growth sans se fier au seul Earned Media Value">
+<meta property="og:description" content="L'Earned Media Value transforme chaque impression en équivalent publicitaire théorique, un chiffre flatteur rarement relié à un euro de revenu réel. Les métriques qui relient vraiment un post créateur à un résultat business.">
+<meta property="og:url" content="https://www.johansimonneau.fr/roi-creator-led-growth-au-dela-earned-media-value">
+<meta property="og:image" content="https://www.johansimonneau.fr/assets/img/blog-roi-creator-led-growth-au-dela-earned-media-value-hero.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.johansimonneau.fr/assets/img/blog-roi-creator-led-growth-au-dela-earned-media-value-hero.png">
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<link rel="preload" href="assets/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.johansimonneau.fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.johansimonneau.fr/blog" },
+        { "@type": "ListItem", "position": 3, "name": "ROI creator-led growth", "item": "https://www.johansimonneau.fr/roi-creator-led-growth-au-dela-earned-media-value" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Mesurer le ROI du creator-led growth sans se fier au seul Earned Media Value",
+      "image": "https://www.johansimonneau.fr/assets/img/blog-roi-creator-led-growth-au-dela-earned-media-value-hero.png",
+      "author": {
+        "@type": "Person",
+        "name": "Johan Simonneau",
+        "url": "https://www.johansimonneau.fr"
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "description": "L'Earned Media Value transforme chaque impression en équivalent publicitaire théorique, un chiffre flatteur rarement relié à un euro de revenu réel. Les métriques qui relient vraiment un post créateur à un résultat business.",
+      "mainEntityOfPage": "https://www.johansimonneau.fr/roi-creator-led-growth-au-dela-earned-media-value"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "L'EMV est-il complètement inutile ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas totalement : il peut donner un ordre de grandeur comparatif entre campagnes. Mais il ne permet ni de vérifier un ROI réel, ni de guider une décision budgétaire, faute de lien avec une conversion effective."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment tracker un créateur jusqu'à une conversion ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Avec un lien tracké, un code promo ou une landing page dédiée par créateur, suivis dans un outil d'analytics — la même logique que pour n'importe quel canal publicitaire suivi correctement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il un budget d'étude de lift de marque pour mesurer un programme créateur ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas nécessairement. Ce type d'étude est surtout pertinent pour des budgets importants ; pour la majorité des entreprises, un pipeline tracé correctement suffit à évaluer la performance réelle."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PTBVL88D"
+height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo">
+      <img src="assets/img/logo-js.png" alt="Johan Simonneau" width="36" height="36" class="logo-img">
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li class="has-megamenu">
+          <button class="services-trigger" id="servicesTrigger" aria-expanded="false" aria-controls="servicesMenu">
+            Services
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="services-menu" id="servicesMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Acquisition</p>
+                <a href="/sea" class="services-menu-item">
+                  <span class="services-menu-item-title">SEA</span>
+                  <span class="services-menu-item-desc">Google Ads Search, Shopping, Display, YouTube.</span>
+                </a>
+                <a href="/sma" class="services-menu-item">
+                  <span class="services-menu-item-title">SMA</span>
+                  <span class="services-menu-item-desc">Meta Ads, TikTok Ads, LinkedIn Ads, UGC.</span>
+                </a>
+                <a href="/mobile-marketing" class="services-menu-item">
+                  <span class="services-menu-item-title">Mobile Marketing</span>
+                  <span class="services-menu-item-desc">ASO, Apple Search Ads, tracking mobile.</span>
+                </a>
+              </div>
+
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Visibilité &amp; performance</p>
+                <a href="/seo" class="services-menu-item">
+                  <span class="services-menu-item-title">SEO</span>
+                  <span class="services-menu-item-desc">Audit technique, cocons sémantiques, netlinking.</span>
+                </a>
+                <a href="/geo" class="services-menu-item">
+                  <span class="services-menu-item-title">GEO</span>
+                  <span class="services-menu-item-desc">Visibilité dans les réponses ChatGPT, Claude, Perplexity.</span>
+                </a>
+                <a href="/analytics" class="services-menu-item">
+                  <span class="services-menu-item-title">Analytics</span>
+                  <span class="services-menu-item-desc">GA4, GTM, Conversion API, tableaux de bord.</span>
+                </a>
+                <a href="/cro" class="services-menu-item">
+                  <span class="services-menu-item-title">CRO</span>
+                  <span class="services-menu-item-desc">A/B testing, optimisation de funnel et de pages.</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="services-menu-footer">
+              <p>Une question sur l'un de ces leviers&nbsp;?</p>
+              <a href="/#contact" class="btn btn-primary services-menu-cta">Contactez-moi</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/ressources">Ressources</a></li>
+        <li><a href="/barometre-ia-growth-marketing" class="nav-baro-link">Baromètre IA</a></li>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li class="has-megamenu lang-switch">
+          <button class="services-trigger" id="langTrigger" aria-expanded="false" aria-controls="langMenu">
+            <span class="lang-flag" aria-hidden="true">🇫🇷</span> FR
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="services-menu services-menu--single" id="langMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <a href="/en" class="services-menu-item" hreflang="en" lang="en">
+                  <span class="services-menu-item-title"><span class="lang-flag" aria-hidden="true">🇬🇧</span> English</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="/#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="sub-breadcrumb" aria-label="Fil d'Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="/">Accueil</a></li>
+      <li class="sep">/</li>
+      <li><a href="/blog">Blog</a></li>
+      <li class="sep">/</li>
+      <li aria-current="page">ROI creator-led growth</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="sub-header">
+    <div class="container sub-header-inner">
+      <a href="/blog" class="sub-pillar-tag">Blog</a>
+      <h1>Mesurer le ROI du creator-led growth sans se fier au seul Earned Media Value</h1>
+      <p class="sub-hook">L'Earned Media Value transforme chaque impression en équivalent publicitaire théorique — un chiffre flatteur, rarement relié à un euro de revenu réel.</p>
+      <p class="sub-byline">
+        <span>Johan Simonneau</span>
+        <span>·</span>
+        <span>17 décembre 2026</span>
+        <span>·</span>
+        <span>5 min de lecture</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="sub-cover">
+    <div class="container">
+      <img src="assets/img/blog-roi-creator-led-growth-au-dela-earned-media-value-hero.webp" alt="Mesurer le ROI du creator-led growth sans se fier au seul Earned Media Value" width="1200" height="630" loading="eager">
+    </div>
+  </section>
+
+  <section class="sub-article">
+    <div class="container sub-article-inner">
+
+<p>L'Earned Media Value (EMV) revient dans presque tous les reportings de programmes créateurs. C'est aussi l'une des métriques les plus faciles à présenter comme un succès, et l'une des moins utiles pour décider d'un budget.</p>
+
+<h2>Ce que mesure vraiment l'EMV (et ce qu'il ne mesure pas)</h2>
+
+<p>L'EMV convertit la portée et l'engagement obtenus en un équivalent théorique de ce qu'aurait coûté le même volume d'exposition en publicité payante. C'est un exercice de simulation, pas une mesure de résultat : il ne dit rien de l'intention d'achat, de la conversion réelle, ni de ce qui se serait passé sans la campagne (l'incrémentalité).</p>
+
+<h2>Les métriques qui relient un post à un résultat business</h2>
+
+<p>Le pipeline attribué d'abord : un lien tracké, un paramètre UTM ou un code promo dédié par créateur permet de relier chaque post à des leads ou des ventes identifiables, dans la même logique que pour n'importe quel autre canal suivi en <a href="/analytics">analytics</a>.</p>
+
+<p>Les signups ou leads tracés ensuite, reliés explicitement à la source créateur grâce à un paramètre dédié — pas seulement comptés dans un total global impossible à décomposer.</p>
+
+<p>Le lift de marque, mesuré par une étude avant/après quand le budget le permet, ou à défaut en observant l'évolution des recherches directes de la marque sur la période de diffusion.</p>
+
+<h2>Ce que dit la donnée la plus solide sur le sujet</h2>
+
+<p>La donnée la mieux établie sur le ROI du creator-led growth — l'écart de performance entre nano-créateurs et macro-influenceurs mesuré sur près de 1,9 million d'achats réels, publié dans le <em>Journal of Marketing</em> — part précisément d'achats constatés, pas d'un équivalent publicitaire théorique. Voir le détail dans <a href="/creator-led-growth-marques-budget-createurs">l'article sur le basculement budgétaire vers les créateurs</a>. C'est cette méthodologie, pas l'EMV, qui rend le résultat crédible.</p>
+
+<h2>Un principe simple : si la métrique ne peut pas baisser, elle ne sert à rien</h2>
+
+<p>L'EMV ne fait que croître : plus on diffuse, plus il grimpe, même quand la campagne échoue à générer un seul lead. Une métrique utile pour piloter un budget doit pouvoir montrer un échec — c'est ce que permettent le pipeline attribué ou les signups tracés, et ce qui manque structurellement à l'EMV (voir aussi <a href="/attention-vs-pipeline-mesurer-creator-led-growth">ce qui se perd entre un post qui cartonne et un lead qualifié</a>).</p>
+
+<h2>Ce qu'il faut retenir</h2>
+
+<p>L'EMV donne un ordre de grandeur de l'exposition obtenue, pas une mesure de résultat business. Le pipeline attribué, les leads tracés et, pour les budgets plus importants, une étude de lift, sont les seules métriques capables de dire si un programme créateur a vraiment généré du revenu.</p>
+
+<h2>FAQ</h2>
+
+<div class="sub-faq">
+  <details>
+    <summary>L'EMV est-il complètement inutile ?</summary>
+    <p>Pas totalement : il peut donner un ordre de grandeur comparatif entre campagnes. Mais il ne permet ni de vérifier un ROI réel, ni de guider une décision budgétaire, faute de lien avec une conversion effective.</p>
+  </details>
+  <details>
+    <summary>Comment tracker un créateur jusqu'à une conversion ?</summary>
+    <p>Avec un lien tracké, un code promo ou une landing page dédiée par créateur, suivis dans un outil d'<a href="/analytics">analytics</a> — la même logique que pour n'importe quel canal publicitaire suivi correctement.</p>
+  </details>
+  <details>
+    <summary>Faut-il un budget d'étude de lift de marque pour mesurer un programme créateur ?</summary>
+    <p>Pas nécessairement. Ce type d'étude est surtout pertinent pour des budgets importants ; pour la majorité des entreprises, un pipeline tracé correctement suffit à évaluer la performance réelle.</p>
+  </details>
+</div>
+
+      <div class="sub-cta">
+        <h3>Envie d'explorer le creator-led growth pour votre marque ou votre activité B2B ?</h3>
+        <div class="sub-cta-actions">
+          <a href="#" class="js-mailto btn btn-primary" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">Échanger sur votre stratégie</a>
+          <span class="sub-cta-mail"><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></span>
+        </div>
+        <p class="sub-cta-link">Pour aller plus loin, voir <a href="/analytics">Analytics</a> pour le tracking, et le <a href="/cro">CRO</a> pour mesurer ce qui convertit vraiment.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sub-pillar-band">
+    <div class="container sub-pillar-band-inner">
+      <p>Pour continuer sur ce sujet.</p>
+      <div class="sub-pillar-band-links">
+      <a href="/cro">CRO →</a>
+      <a href="/analytics">Analytics →</a>
+      <a href="/creator-led-growth-marques-budget-createurs">Creator-led growth : les chiffres →</a>
+      <a href="/ressources">Toutes les ressources →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo">
+        <img src="assets/img/logo-js-white.webp" alt="Johan Simonneau" width="36" height="36" class="logo-img" loading="lazy">
+      </a>
+      <p>Johan Simonneau · Consultant Traffic Management &amp; Acquisition basé à Chambéry.</p>
+      <p>8+ ans d'expertise en acquisition B2B et B2C pour générer du revenu pour votre entreprise.</p>
+      <p class="footer-cities">Consultant marketing &amp; growth à <a href="/consultant-marketing-digital-chambery">Chambéry</a>, <a href="/consultant-marketing-digital-aix-les-bains">Aix-les-Bains</a>, <a href="/consultant-marketing-digital-albertville">Albertville</a>, <a href="/consultant-marketing-digital-saint-jean-de-maurienne">Maurienne</a>, <a href="/consultant-marketing-digital-valence">Valence</a>, <a href="/consultant-marketing-digital-lyon">Lyon</a>, <a href="/consultant-marketing-digital-annecy">Annecy</a>, <a href="/consultant-marketing-digital-grenoble">Grenoble</a>, <a href="/consultant-marketing-digital-geneve">Genève</a> et <a href="/consultant-marketing-digital-paris">Paris</a>.</p>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Services</p>
+      <ul>
+        <li><a href="/sea">SEA</a></li>
+        <li><a href="/sma">SMA</a></li>
+        <li><a href="/seo">SEO</a></li>
+        <li><a href="/geo">GEO</a></li>
+        <li><a href="/mobile-marketing">Mobile Marketing</a></li>
+        <li><a href="/analytics">Analytics</a></li>
+        <li><a href="/cro">CRO</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Navigation</p>
+      <ul>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li><a href="/diagnostic">Diagnostic gratuit</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/sim-lab">SIM Lab</a></li>
+        <li><a href="/comment-je-travaille">Comment je travaille</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <p class="footer-heading">Contact</p>
+      <ul>
+        <li><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/johansimonneau/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2026 Johan Simonneau. Tous droits réservés.</p>
+    <nav class="footer-legal" aria-label="Mentions légales">
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/politique-de-confidentialite">Politique de confidentialité</a>
+      <a href="/cgp">CGP</a>
+      <a href="#" id="cookieManage">Gérer mes cookies</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+<script src="cookie-consent.js" defer></script>
+<script src="utm-tracking.js" defer></script>
+<script src="impact-semrush.js" defer></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

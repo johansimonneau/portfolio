@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Consent Mode : refus par défaut tant que l'utilisateur n'a pas choisi -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'analytics_storage': 'denied',
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied'
+});
+(function() {
+  var consent = localStorage.getItem('cookie_consent');
+  if (consent === 'accepted') {
+    gtag('consent', 'update', { 'analytics_storage': 'granted' });
+  }
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sales-led ou product-led : le creator-led growth ne se pilote pas pareil selon votre motion | Blog — Johan Simonneau</title>
+<meta name="description" content="Le même programme créateur sert deux objectifs radicalement différents selon que votre croissance repose sur des commerciaux ou sur le produit lui-même. Ce que ça change dans le brief créateur et dans la mesure du résultat.">
+
+<link rel="canonical" href="https://www.johansimonneau.fr/creator-led-growth-sales-led-ou-product-led">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sales-led ou product-led : le creator-led growth ne se pilote pas pareil selon votre motion">
+<meta property="og:description" content="Le même programme créateur sert deux objectifs radicalement différents selon que votre croissance repose sur des commerciaux ou sur le produit lui-même. Ce que ça change dans le brief créateur et dans la mesure du résultat.">
+<meta property="og:url" content="https://www.johansimonneau.fr/creator-led-growth-sales-led-ou-product-led">
+<meta property="og:image" content="https://www.johansimonneau.fr/assets/img/blog-creator-led-growth-sales-led-ou-product-led-hero.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.johansimonneau.fr/assets/img/blog-creator-led-growth-sales-led-ou-product-led-hero.png">
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<link rel="preload" href="assets/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.johansimonneau.fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.johansimonneau.fr/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Sales-led ou product-led", "item": "https://www.johansimonneau.fr/creator-led-growth-sales-led-ou-product-led" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Sales-led ou product-led : le creator-led growth ne se pilote pas pareil selon votre motion",
+      "image": "https://www.johansimonneau.fr/assets/img/blog-creator-led-growth-sales-led-ou-product-led-hero.png",
+      "author": {
+        "@type": "Person",
+        "name": "Johan Simonneau",
+        "url": "https://www.johansimonneau.fr"
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "description": "Le même programme créateur sert deux objectifs radicalement différents selon que votre croissance repose sur des commerciaux ou sur le produit lui-même. Ce que ça change dans le brief créateur et dans la mesure du résultat.",
+      "mainEntityOfPage": "https://www.johansimonneau.fr/creator-led-growth-sales-led-ou-product-led"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Peut-on mixer sales-led et product-led dans un même programme créateur ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, mais cela suppose deux parcours de suivi distincts et, le plus souvent, deux appels à l'action ou expériences d'atterrissage différents selon le segment visé."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle motion convient le mieux au creator-led growth en B2B SaaS ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aucune des deux n'est intrinsèquement supérieure pour ce canal : la bonne motion est celle qui correspond déjà au parcours d'adoption naturel du produit, pas un choix propre au canal créateur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le brief créateur doit-il mentionner explicitement la motion visée ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas nécessairement en ces termes, mais elle doit transparaître clairement dans l'appel à l'action et le cadrage demandés au créateur, pour éviter un contenu qui pousse vers la mauvaise étape suivante."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PTBVL88D"
+height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo">
+      <img src="assets/img/logo-js.png" alt="Johan Simonneau" width="36" height="36" class="logo-img">
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li class="has-megamenu">
+          <button class="services-trigger" id="servicesTrigger" aria-expanded="false" aria-controls="servicesMenu">
+            Services
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="services-menu" id="servicesMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Acquisition</p>
+                <a href="/sea" class="services-menu-item">
+                  <span class="services-menu-item-title">SEA</span>
+                  <span class="services-menu-item-desc">Google Ads Search, Shopping, Display, YouTube.</span>
+                </a>
+                <a href="/sma" class="services-menu-item">
+                  <span class="services-menu-item-title">SMA</span>
+                  <span class="services-menu-item-desc">Meta Ads, TikTok Ads, LinkedIn Ads, UGC.</span>
+                </a>
+                <a href="/mobile-marketing" class="services-menu-item">
+                  <span class="services-menu-item-title">Mobile Marketing</span>
+                  <span class="services-menu-item-desc">ASO, Apple Search Ads, tracking mobile.</span>
+                </a>
+              </div>
+
+              <div class="services-menu-col">
+                <p class="services-menu-heading">Visibilité &amp; performance</p>
+                <a href="/seo" class="services-menu-item">
+                  <span class="services-menu-item-title">SEO</span>
+                  <span class="services-menu-item-desc">Audit technique, cocons sémantiques, netlinking.</span>
+                </a>
+                <a href="/geo" class="services-menu-item">
+                  <span class="services-menu-item-title">GEO</span>
+                  <span class="services-menu-item-desc">Visibilité dans les réponses ChatGPT, Claude, Perplexity.</span>
+                </a>
+                <a href="/analytics" class="services-menu-item">
+                  <span class="services-menu-item-title">Analytics</span>
+                  <span class="services-menu-item-desc">GA4, GTM, Conversion API, tableaux de bord.</span>
+                </a>
+                <a href="/cro" class="services-menu-item">
+                  <span class="services-menu-item-title">CRO</span>
+                  <span class="services-menu-item-desc">A/B testing, optimisation de funnel et de pages.</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="services-menu-footer">
+              <p>Une question sur l'un de ces leviers&nbsp;?</p>
+              <a href="/#contact" class="btn btn-primary services-menu-cta">Contactez-moi</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/ressources">Ressources</a></li>
+        <li><a href="/barometre-ia-growth-marketing" class="nav-baro-link">Baromètre IA</a></li>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li class="has-megamenu lang-switch">
+          <button class="services-trigger" id="langTrigger" aria-expanded="false" aria-controls="langMenu">
+            <span class="lang-flag" aria-hidden="true">🇫🇷</span> FR
+            <svg class="services-trigger-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="services-menu services-menu--single" id="langMenu">
+            <div class="services-menu-inner">
+              <div class="services-menu-col">
+                <a href="/en" class="services-menu-item" hreflang="en" lang="en">
+                  <span class="services-menu-item-title"><span class="lang-flag" aria-hidden="true">🇬🇧</span> English</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="/#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="sub-breadcrumb" aria-label="Fil d'Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="/">Accueil</a></li>
+      <li class="sep">/</li>
+      <li><a href="/blog">Blog</a></li>
+      <li class="sep">/</li>
+      <li aria-current="page">Sales-led ou product-led</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="sub-header">
+    <div class="container sub-header-inner">
+      <a href="/blog" class="sub-pillar-tag">Blog</a>
+      <h1>Sales-led ou product-led : le creator-led growth ne se pilote pas pareil selon votre motion</h1>
+      <p class="sub-hook">Le même programme créateur sert deux objectifs radicalement différents selon que votre croissance repose sur des commerciaux ou sur le produit lui-même.</p>
+      <p class="sub-byline">
+        <span>Johan Simonneau</span>
+        <span>·</span>
+        <span>17 décembre 2026</span>
+        <span>·</span>
+        <span>5 min de lecture</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="sub-cover">
+    <div class="container">
+      <img src="assets/img/blog-creator-led-growth-sales-led-ou-product-led-hero.webp" alt="Sales-led ou product-led : le creator-led growth ne se pilote pas pareil selon votre motion" width="1200" height="630" loading="eager">
+    </div>
+  </section>
+
+  <section class="sub-article">
+    <div class="container sub-article-inner">
+
+<p>Sales-led et product-led growth ne mobilisent pas le contenu créateur de la même façon, parce que l'étape qui suit le clic n'est pas la même. Appliquer le brief et les métriques d'une motion à l'autre produit un programme créateur mal calibré, quels que soient par ailleurs la qualité du contenu et le choix des créateurs.</p>
+
+<h2>Sales-led : le créateur nourrit le pipeline commercial</h2>
+
+<p>Dans une motion sales-led, le contenu créateur sert à éduquer et pré-qualifier un prospect avant une conversation commerciale. Le succès se mesure en demandes de démo ou en leads qualifiés transmis aux commerciaux — pas en inscriptions directes. Le brief met l'accent sur un problème métier, que le créateur illustre, plutôt que sur une démonstration produit détaillée.</p>
+
+<h2>Product-led : le créateur mène directement au produit</h2>
+
+<p>Dans une motion product-led, le contenu créateur doit conduire vers un essai gratuit ou une inscription en self-service, sans passer par une conversation commerciale. Le succès se mesure en activations, en inscriptions, en usage réel du produit — pas en leads. Le brief met l'accent sur un appel à l'action clair et sans friction vers l'essai direct du produit.</p>
+
+<h2>Le même créateur, deux briefs différents</h2>
+
+<p>Un même créateur collaborant avec une entreprise sales-led et une entreprise product-led recevra deux briefs très différents : dans le premier cas, poser un problème métier reconnaissable par la cible ; dans le second, montrer concrètement le produit résoudre ce problème à l'écran, en direction d'un essai immédiat.</p>
+
+<h2>L'erreur la plus fréquente : mesurer un programme product-led avec des métriques sales-led (ou l'inverse)</h2>
+
+<p>Suivre un programme product-led avec des métriques de leads qualifiés masque sa vraie performance, puisque l'objectif réel est l'activation directe — voir <a href="/attention-vs-pipeline-mesurer-creator-led-growth">attention ≠ pipeline</a> pour la logique générale de ce décalage. À l'inverse, suivre un programme sales-led avec des métriques d'inscription brutes sous-estime sa valeur, puisque son but est de nourrir un pipeline commercial, pas de générer des comptes self-service. Voir aussi <a href="/roi-creator-led-growth-au-dela-earned-media-value">pourquoi l'Earned Media Value seul ne distingue pas les deux cas</a>.</p>
+
+<h2>Ce qu'il faut retenir</h2>
+
+<p>Le creator-led growth n'a pas une seule définition du succès : elle dépend de la motion de croissance de l'entreprise. Un brief et des métriques calqués sur la mauvaise motion faussent le jugement porté sur le programme, même quand le contenu et le choix des créateurs sont bons.</p>
+
+<h2>FAQ</h2>
+
+<div class="sub-faq">
+  <details>
+    <summary>Peut-on mixer sales-led et product-led dans un même programme créateur ?</summary>
+    <p>Oui, mais cela suppose deux parcours de suivi distincts et, le plus souvent, deux appels à l'action ou expériences d'atterrissage différents selon le segment visé.</p>
+  </details>
+  <details>
+    <summary>Quelle motion convient le mieux au creator-led growth en B2B SaaS ?</summary>
+    <p>Aucune des deux n'est intrinsèquement supérieure pour ce canal : la bonne motion est celle qui correspond déjà au parcours d'adoption naturel du produit, pas un choix propre au canal créateur.</p>
+  </details>
+  <details>
+    <summary>Le brief créateur doit-il mentionner explicitement la motion visée ?</summary>
+    <p>Pas nécessairement en ces termes, mais elle doit transparaître clairement dans l'appel à l'action et le cadrage demandés au créateur, pour éviter un contenu qui pousse vers la mauvaise étape suivante.</p>
+  </details>
+</div>
+
+      <div class="sub-cta">
+        <h3>Envie d'explorer le creator-led growth pour votre marque ou votre activité B2B ?</h3>
+        <div class="sub-cta-actions">
+          <a href="#" class="js-mailto btn btn-primary" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">Échanger sur votre stratégie</a>
+          <span class="sub-cta-mail"><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></span>
+        </div>
+        <p class="sub-cta-link">Pour aller plus loin, voir <a href="/creator-led-growth-mecanique-organique-amplification-outbound">la mécanique creator-led growth en 3 étapes</a>, et l'approche <a href="/sma">SMA</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sub-pillar-band">
+    <div class="container sub-pillar-band-inner">
+      <p>Pour continuer sur ce sujet.</p>
+      <div class="sub-pillar-band-links">
+      <a href="/sma">SMA →</a>
+      <a href="/creator-led-growth-mecanique-organique-amplification-outbound">La mécanique creator-led growth →</a>
+      <a href="/creator-led-growth-marques-budget-createurs">Creator-led growth : les chiffres →</a>
+      <a href="/ressources">Toutes les ressources →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo">
+        <img src="assets/img/logo-js-white.webp" alt="Johan Simonneau" width="36" height="36" class="logo-img" loading="lazy">
+      </a>
+      <p>Johan Simonneau · Consultant Traffic Management &amp; Acquisition basé à Chambéry.</p>
+      <p>8+ ans d'expertise en acquisition B2B et B2C pour générer du revenu pour votre entreprise.</p>
+      <p class="footer-cities">Consultant marketing &amp; growth à <a href="/consultant-marketing-digital-chambery">Chambéry</a>, <a href="/consultant-marketing-digital-aix-les-bains">Aix-les-Bains</a>, <a href="/consultant-marketing-digital-albertville">Albertville</a>, <a href="/consultant-marketing-digital-saint-jean-de-maurienne">Maurienne</a>, <a href="/consultant-marketing-digital-valence">Valence</a>, <a href="/consultant-marketing-digital-lyon">Lyon</a>, <a href="/consultant-marketing-digital-annecy">Annecy</a>, <a href="/consultant-marketing-digital-grenoble">Grenoble</a>, <a href="/consultant-marketing-digital-geneve">Genève</a> et <a href="/consultant-marketing-digital-paris">Paris</a>.</p>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Services</p>
+      <ul>
+        <li><a href="/sea">SEA</a></li>
+        <li><a href="/sma">SMA</a></li>
+        <li><a href="/seo">SEO</a></li>
+        <li><a href="/geo">GEO</a></li>
+        <li><a href="/mobile-marketing">Mobile Marketing</a></li>
+        <li><a href="/analytics">Analytics</a></li>
+        <li><a href="/cro">CRO</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Navigation</p>
+      <ul>
+        <li><a href="/tarifs">Tarifs</a></li>
+        <li><a href="/realisations">Réalisations</a></li>
+        <li><a href="/a-propos">À propos</a></li>
+        <li><a href="/diagnostic">Diagnostic gratuit</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/sim-lab">SIM Lab</a></li>
+        <li><a href="/comment-je-travaille">Comment je travaille</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <p class="footer-heading">Contact</p>
+      <ul>
+        <li><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/johansimonneau/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2026 Johan Simonneau. Tous droits réservés.</p>
+    <nav class="footer-legal" aria-label="Mentions légales">
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/politique-de-confidentialite">Politique de confidentialité</a>
+      <a href="/cgp">CGP</a>
+      <a href="#" id="cookieManage">Gérer mes cookies</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+<script src="cookie-consent.js" defer></script>
+<script src="utm-tracking.js" defer></script>
+<script src="impact-semrush.js" defer></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
