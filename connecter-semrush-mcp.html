@@ -76,7 +76,7 @@ gtag('consent', 'default', {
     {
       "@type": "TechArticle",
       "headline": "Connecter Semrush en MCP à Claude ou ChatGPT",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-23",
       "author": {
         "@type": "Person",
         "@id": "https://www.johansimonneau.fr/#person",
@@ -110,10 +110,10 @@ gtag('consent', 'default', {
         },
         {
           "@type": "Question",
-          "name": "Dois-je choisir entre la v1 et la v2 de l'URL du serveur ?",
+          "name": "L'ancienne URL v1 du serveur fonctionne-t-elle encore ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La v2 est celle indiquée pour les clients récents dans la commande Claude Code officielle ; la v1 reste documentée. En cas de doute, la documentation officielle liée ci-dessus fait foi."
+            "text": "La documentation officielle de Semrush ne mentionne plus que la v2 (https://mcp.semrush.com/v2/mcp) ; la v1 n'y figure plus. Utilisez la v2 ci-dessus."
           }
         },
         {
@@ -264,12 +264,11 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
 </dl>
 
 <h2>Comment se connecter</h2>
-<p>URL du serveur (v2, celle indiquée dans la documentation officielle pour les clients récents)&nbsp;:</p>
+<p>URL du serveur&nbsp;:</p>
 <pre class="sub-code"><code>https://mcp.semrush.com/v2/mcp</code></pre>
 <p>Avec Claude Code (ligne de commande)&nbsp;:</p>
 <pre class="sub-code"><code>claude mcp add semrush https://mcp.semrush.com/v2/mcp -t http</code></pre>
 <p>Avec un client à interface graphique (Claude.ai, ChatGPT...)&nbsp;: dans les réglages de connecteurs, ajoutez un connecteur personnalisé et collez cette URL.</p>
-<p>Une version v1 (<code>https://mcp.semrush.com/v1/mcp</code>) existe aussi dans la documentation&nbsp;; vérifiez sur la doc officielle laquelle correspond à votre client au moment de la connexion, les éditeurs migrent parfois leurs clients vers la dernière version disponible.</p>
 
 <h2>Authentification</h2>
 <p>OAuth&nbsp;2.1 par défaut (connexion à votre compte Semrush). Une clé d'API est proposée en alternative pour les clients qui ne gèrent pas OAuth. Nécessite un abonnement Semrush payant avec des unités d'API disponibles.</p>
@@ -284,8 +283,8 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
     <p>Non, il nécessite un abonnement Semrush payant avec des unités d'API disponibles — vérifiez votre forfait sur la documentation officielle.</p>
   </details>
   <details>
-    <summary>Dois-je choisir entre la v1 et la v2 de l'URL du serveur ?</summary>
-    <p>La v2 est celle indiquée pour les clients récents dans la commande Claude Code officielle ; la v1 reste documentée. En cas de doute, la documentation officielle liée ci-dessus fait foi.</p>
+    <summary>L'ancienne URL v1 du serveur fonctionne-t-elle encore ?</summary>
+    <p>La documentation officielle de Semrush ne mentionne plus que la v2 (https://mcp.semrush.com/v2/mcp) ; la v1 n'y figure plus. Utilisez la v2 ci-dessus.</p>
   </details>
   <details>
     <summary>Une clé API est-elle obligatoire ?</summary>
@@ -294,7 +293,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
 </div>
 
       <div class="sub-cta">
-        <h3>Envie d'avoir les 15 connecteurs sous la main&nbsp;?</h3>
+        <h3>Envie d'avoir les 24 connecteurs sous la main&nbsp;?</h3>
         <div class="sub-cta-actions">
           <a href="/kit-mcp-marketing#guideFormSection" class="btn btn-primary">Télécharger la librairie complète</a>
           <span class="sub-cta-mail"><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></span>
