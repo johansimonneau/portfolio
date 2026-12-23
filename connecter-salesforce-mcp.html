@@ -61,7 +61,7 @@ gtag('consent', 'default', {
     {
       "@type": "TechArticle",
       "headline": "Connecter Salesforce en MCP à Claude ou ChatGPT",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-23",
       "author": { "@type": "Person", "@id": "https://www.johansimonneau.fr/#person", "name": "Johan Simonneau", "url": "https://www.johansimonneau.fr/a-propos" },
       "description": "Comment connecter les serveurs MCP officiels hébergés par Salesforce : activation par org, authentification, lien vers la doc officielle.",
       "mainEntityOfPage": "https://www.johansimonneau.fr/connecter-salesforce-mcp",
@@ -76,7 +76,7 @@ gtag('consent', 'default', {
         {
           "@type": "Question",
           "name": "Existe-t-il une URL de serveur MCP Salesforce unique à utiliser ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Non — chaque organisation Salesforce héberge et active son propre serveur MCP, avec sa propre URL générée lors de l'activation. Il n'y a pas d'URL globale commune à tous les comptes." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Oui, désormais : une URL fixe pour la production (https://api.salesforce.com/platform/mcp/v1/platform/headless) et une pour les sandbox. L'activation reste cependant requise par org, via Setup > MCP Servers, avec enregistrement de l'agent dans la Headless Toolkit App." }
         },
         {
           "@type": "Question",
@@ -211,32 +211,34 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
     <div class="container sub-header-inner">
       <a href="/kit-mcp-marketing" class="sub-pillar-tag">Librairie MCP Marketing</a>
       <h1>Connecter Salesforce en MCP à Claude ou ChatGPT</h1>
-      <p class="sub-hook">Salesforce héberge ses propres serveurs MCP, activables directement depuis votre org, pour piloter vos données CRM en langage naturel — en disponibilité générale depuis le 29 avril 2026.</p>
+      <p class="sub-hook">Le Salesforce MCP Server dispose désormais d'une URL fixe (production et sandbox), à activer par org, pour piloter vos données CRM en langage naturel — en disponibilité générale depuis le 29 avril 2026.</p>
     </div>
   </section>
 
   <section class="sub-article">
     <div class="container sub-article-inner">
 
-<p>Contrairement à la plupart des connecteurs de cette librairie, Salesforce ne publie pas une URL de serveur unique&nbsp;: chaque organisation Salesforce héberge et active son propre serveur MCP, avec ses propres permissions et son propre point d'accès.</p>
+<p>Le « Salesforce MCP Server » (disponibilité générale) donne accès à plus de 28&nbsp;000 API Salesforce via un petit nombre d'outils stables, appuyés sur une bibliothèque de compétences (« skills ») maintenue par Salesforce. Il remplace le précédent « Headless&nbsp;360 MCP Server », resté en bêta et dont le retrait est annoncé pour le 8&nbsp;mars&nbsp;2027.</p>
 
 <h2>Statut &amp; type de connexion</h2>
 <dl class="sub-status">
   <div><dt>Éditeur</dt><dd>Salesforce</dd></div>
   <div><dt>Statut</dt><dd>Officiel (disponibilité générale depuis le 29/04/2026)</dd></div>
-  <div><dt>Connexion</dt><dd>Distante — activée par org, pas d'URL globale unique</dd></div>
+  <div><dt>Connexion</dt><dd>Distante — URL fixe (production ou sandbox), activation requise par org</dd></div>
 </dl>
 
 <h2>Comment se connecter</h2>
 <ol>
-  <li>Activer un serveur dans <em>Configuration &gt; API Catalog &gt; MCP Servers</em> de votre org.</li>
-  <li>Créer une External Client App avec les scopes <code>mcp_api</code> et <code>refresh_token</code>.</li>
-  <li>Connecter votre client (Postman pour tester, puis Claude, ChatGPT ou un autre client MCP) avec l'endpoint propre à votre org, généré à l'activation du serveur.</li>
+  <li>Activer le serveur dans <em>Configuration &gt; MCP Servers &gt; Salesforce &gt; Activate</em> de votre org (Edition Enterprise et au-dessus, API v68.0+).</li>
+  <li>Enregistrer votre agent dans la Headless Toolkit App — cette étape configure automatiquement l'External Client App nécessaire.</li>
+  <li>Connecter votre client MCP (Claude, ChatGPT, etc.) à l'URL correspondante :</li>
 </ol>
-<p>Des serveurs standards prêts à l'emploi existent pour la plateforme Agentforce&nbsp;360, Tableau Next ou les requêtes Data&nbsp;360 SQL&nbsp;; des serveurs personnalisés peuvent aussi exposer vos propres flows et actions Apex.</p>
+<pre class="sub-code">Production : https://api.salesforce.com/platform/mcp/v1/platform/headless
+Sandbox/Scratch : https://api.salesforce.com/platform/mcp/v1/sandbox/platform/headless</pre>
+<p>En org de production, l'activation nécessite la facturation à l'usage (« usage-based billing ») — les outils Dispatch y sont facturés à l'usage. Pour tester sans engager de facturation, utilisez une sandbox.</p>
 
 <h2>Authentification</h2>
-<p>OAuth&nbsp;2.0 avec PKCE. Chaque action s'exécute avec l'identité et les permissions de l'utilisateur authentifié (CRUD, sécurité au niveau champ, règles de partage) — pas de compte de service anonyme, et chaque modification reste tracée dans votre journal d'audit habituel.</p>
+<p>OAuth&nbsp;2.0. Chaque action s'exécute avec l'identité et les permissions de l'utilisateur authentifié (CRUD, sécurité au niveau champ, règles de partage) — pas de compte de service anonyme, et chaque modification reste tracée dans votre journal d'audit habituel.</p>
 
 <h2>Documentation officielle</h2>
 <p><a href="https://developer.salesforce.com/docs/platform/hosted-mcp-servers" target="_blank" rel="noopener">developer.salesforce.com — Hosted MCP Servers</a></p>
@@ -245,7 +247,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
 <h2>FAQ</h2>
   <details>
     <summary>Existe-t-il une URL de serveur MCP Salesforce unique à utiliser ?</summary>
-    <p>Non — chaque organisation Salesforce héberge et active son propre serveur MCP, avec sa propre URL générée lors de l'activation. Il n'y a pas d'URL globale commune à tous les comptes.</p>
+    <p>Oui, désormais : une URL fixe pour la production et une pour les sandbox (voir ci-dessus). L'activation reste cependant requise par org, via Setup &gt; MCP Servers, avec enregistrement de l'agent dans la Headless Toolkit App.</p>
   </details>
   <details>
     <summary>Ce connecteur est-il pensé pour le Marketing Cloud spécifiquement ?</summary>

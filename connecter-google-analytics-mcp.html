@@ -76,7 +76,7 @@ gtag('consent', 'default', {
     {
       "@type": "TechArticle",
       "headline": "Connecter Google Analytics (GA4) en MCP à Claude ou ChatGPT",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-23",
       "author": {
         "@type": "Person",
         "@id": "https://www.johansimonneau.fr/#person",
@@ -105,7 +105,7 @@ gtag('consent', 'default', {
           "name": "Ce connecteur peut-il écrire dans mon compte Google Analytics ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Non, il est documenté en lecture seule (portée analytics.readonly) : il peut consulter vos rapports mais pas modifier la configuration de votre compte."
+            "text": "Par défaut non : la portée est analytics.readonly, en lecture seule. Le serveur documente désormais quelques outils d'écriture ciblés (annotations, dimensions personnalisées, événements clés), mais ils restent désactivés tant que le flag --allow-write et la portée analytics.edit ne sont pas activés explicitement."
           }
         },
         {
@@ -260,18 +260,18 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
 <dl class="sub-status">
   <div><dt>Éditeur</dt><dd>Google</dd></div>
   <div><dt>Statut</dt><dd>Officiel</dd></div>
-  <div><dt>Connexion</dt><dd>Locale (commande)</dd></div>
+  <div><dt>Connexion</dt><dd>Locale (commande) ou distante (HTTP + OAuth 2.1, multi-tenant)</dd></div>
 </dl>
 
 <h2>Comment se connecter</h2>
 <p>Le serveur est distribué sous forme de paquet Python <code>analytics-mcp</code>, à lancer avec <code>pipx</code> (ou <code>uvx</code>)&nbsp;:</p>
 <pre class="sub-code"><code>pipx run analytics-mcp</code></pre>
 <p>Pour l'ajouter à Claude Code (l'outil en ligne de commande)&nbsp;:</p>
-<pre class="sub-code"><code>claude mcp add analytics-mcp</code></pre>
-<p>Le dépôt officiel documente aussi une configuration pour d'autres clients (dont Gemini CLI). Les options exactes — variables d'environnement à transmettre, arguments optionnels — sont détaillées dans le README officiel, à consulter avant l'installation.</p>
+<pre class="sub-code"><code>claude mcp add analytics-mcp --scope user -e "GOOGLE_APPLICATION_CREDENTIALS=..." -e "GOOGLE_CLOUD_PROJECT=..." -- pipx run analytics-mcp</code></pre>
+<p>Le dépôt officiel documente aussi un mode distant multi-tenant (<code>--transport http --oauth</code>, déployable par exemple sur Cloud Run) et une configuration pour d'autres clients (dont Gemini CLI). Les options exactes — variables d'environnement à transmettre, arguments optionnels — sont détaillées dans le README officiel, à consulter avant l'installation.</p>
 
 <h2>Authentification</h2>
-<p>OAuth via les identifiants applicatifs par défaut de Google (Application Default Credentials), avec une portée en lecture seule (<code>analytics.readonly</code>). Variable d'environnement à renseigner&nbsp;: <code>GOOGLE_APPLICATION_CREDENTIALS</code> (chemin vers votre fichier d'identifiants). L'usurpation d'identité par compte de service est possible en option.</p>
+<p>OAuth via les identifiants applicatifs par défaut de Google (Application Default Credentials) en local, ou OAuth 2.1 en mode distant. Portée par défaut en lecture seule (<code>analytics.readonly</code>) ; des outils d'écriture ciblés (création d'annotations de propriété, de dimensions personnalisées, d'événements clés) existent mais restent désactivés par défaut, à activer explicitement via le flag <code>--allow-write</code> et la portée <code>analytics.edit</code>. Variable d'environnement à renseigner en local&nbsp;: <code>GOOGLE_APPLICATION_CREDENTIALS</code> (chemin vers votre fichier d'identifiants). L'usurpation d'identité par compte de service est possible en option.</p>
 
 <h2>Documentation officielle</h2>
 <p><a href="https://github.com/googleanalytics/google-analytics-mcp" target="_blank" rel="noopener">github.com/googleanalytics/google-analytics-mcp</a></p>
@@ -280,7 +280,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
 <h2>FAQ</h2>
   <details>
     <summary>Ce connecteur peut-il écrire dans mon compte Google Analytics ?</summary>
-    <p>Non, il est documenté en lecture seule (portée analytics.readonly) : il peut consulter vos rapports mais pas modifier la configuration de votre compte.</p>
+    <p>Par défaut non&nbsp;: la portée est <code>analytics.readonly</code>, en lecture seule. Le serveur documente désormais quelques outils d'écriture ciblés (annotations, dimensions personnalisées, événements clés), mais ils restent désactivés tant que le flag <code>--allow-write</code> et la portée <code>analytics.edit</code> ne sont pas activés explicitement.</p>
   </details>
   <details>
     <summary>Faut-il un compte Google Cloud pour l'utiliser ?</summary>
@@ -293,7 +293,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
 </div>
 
       <div class="sub-cta">
-        <h3>Envie d'avoir les 15 connecteurs sous la main&nbsp;?</h3>
+        <h3>Envie d'avoir les 24 connecteurs sous la main&nbsp;?</h3>
         <div class="sub-cta-actions">
           <a href="/kit-mcp-marketing#guideFormSection" class="btn btn-primary">Télécharger la librairie complète</a>
           <span class="sub-cta-mail"><a href="#" class="js-mailto" data-mailto-u="johansimonneau.pro" data-mailto-d="gmail.com">johansimonneau.pro [at] gmail.com</a></span>
