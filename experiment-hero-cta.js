@@ -2,9 +2,9 @@
    Johan Simonneau — Portfolio
    experiment-hero-cta.js — SIM Lab, Test n°1 : intitulé du CTA principal
    du hero (page d'accueil). Répartition 50/50 par visiteur, mémorisée en
-   localStorage. Les événements sont poussés dans dataLayer via gtag ;
-   ils ne remontent à Google Analytics que si les cookies de mesure ont
-   été acceptés (cf. cookie-consent.js, qui charge GTM sous condition).
+   localStorage. Les événements passent par window.simTrack et ne sont
+   envoyés que si les cookies de mesure ont été acceptés
+   (cf. cookie-consent.js, qui charge GTM et PostHog sous condition).
    ========================================================================== */
 
 (function () {
@@ -32,15 +32,18 @@
   }
 
   function track(eventName) {
-    if (typeof window.gtag === "function") {
-      window.gtag("event", eventName, {
+    if (typeof window.simTrack === "function") {
+      window.simTrack(eventName, {
         experiment: "hero_cta_copy",
         variant: variant
       });
     }
   }
 
-  track("sim_lab_experiment_view");
+  // La vue n'est comptée qu'une fois la mesure acceptée et prête.
+  document.addEventListener("sim:mesure-prete", function () {
+    track("sim_lab_experiment_view");
+  });
   cta.addEventListener("click", function () {
     track("sim_lab_experiment_click");
   });
