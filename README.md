@@ -248,6 +248,11 @@ référent (`organic` pour les moteurs, `ai` pour ChatGPT/Perplexity/Claude…,
 - GTM : événement `attribution_ready` poussé dans `dataLayer` avec
   `first_source/medium/campaign` et `last_source/medium/campaign`, à mapper
   en variables de couche de données / propriétés utilisateur GA4.
+- Prises de contact (`cookie-consent.js`, après consentement seulement) :
+  événements `clic_rdv` (lien Calendly), `clic_email` (lien mailto) et
+  `formulaire_envoye` (`guide.js`, après envoi réussi), transmis à GA4 et
+  PostHog par `window.simTrack(nom, paramètres)`. À marquer comme
+  « événements clés » dans GA4.
 - Le `gclid` transmis dans l'email permet l'import de conversions hors ligne
   dans Google Ads (même logique pour `msclkid` côté Microsoft Ads).
 
