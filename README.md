@@ -264,6 +264,15 @@ tête de `<head>` sur chaque page). Polices auto-hébergées (`assets/fonts/`)
 pour éviter toute transmission de l'IP du visiteur à Google avant
 consentement. Détails complets dans `politique-de-confidentialite.html`.
 
+Deux finalités sont recueillies séparément (`localStorage`) :
+
+- `cookie_consent` (`accepted` / `declined`) : mesure d'audience
+  (`analytics_storage`, PostHog) ;
+- `ads_consent` (`granted` / `denied`) : publicité (`ad_storage`,
+  `ad_user_data`, `ad_personalization`), accordée uniquement par
+  « Tout accepter ». Sans cette clé (accord donné sur l'ancien bandeau), la
+  publicité reste refusée.
+
 **Google Tag Manager n'est chargé qu'après consentement** (accepté lors
 d'une visite précédente, ou au clic sur "Accepter" dans le bandeau) —
 `cookie-consent.js` injecte le script `gtm.js` dynamiquement plutôt que de
