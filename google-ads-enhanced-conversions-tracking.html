@@ -20,13 +20,13 @@ gtag('consent', 'default', {
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Enhanced Conversions sur Google Ads : comment ça marche, et les erreurs qui cassent le signal | Blog — Johan Simonneau</title>
-<meta name="description" content="Les conversions améliorées (Enhanced Conversions) récupèrent du signal de conversion perdu aux restrictions cookies. Mécanique réelle, les deux modes Web et Leads, et les erreurs de configuration les plus fréquentes.">
+<title>Enhanced Conversions Google Ads : guide 2026 et erreurs</title>
+<meta name="description" content="Enhanced Conversions Google Ads : définition, réglage unique Web et Leads depuis 2026, activation pas à pas et erreurs qui bloquent le suivi.">
 
 <link rel="canonical" href="https://www.johansimonneau.fr/google-ads-enhanced-conversions-tracking">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Enhanced Conversions sur Google Ads : comment ça marche, et les erreurs qui cassent le signal">
-<meta property="og:description" content="Les conversions améliorées (Enhanced Conversions) récupèrent du signal de conversion perdu aux restrictions cookies. Mécanique réelle, les deux modes Web et Leads, et les erreurs de configuration les plus fréquentes.">
+<meta property="og:title" content="Enhanced Conversions Google Ads : fonctionnement, activation et erreurs à éviter">
+<meta property="og:description" content="Enhanced Conversions Google Ads : définition, réglage unique Web et Leads depuis 2026, activation pas à pas et erreurs qui bloquent le suivi.">
 <meta property="og:url" content="https://www.johansimonneau.fr/google-ads-enhanced-conversions-tracking">
 <meta property="og:image" content="https://www.johansimonneau.fr/assets/img/blog-google-ads-enhanced-conversions-tracking-hero.png">
 <meta property="og:image:width" content="1200">
@@ -51,14 +51,29 @@ gtag('consent', 'default', {
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.johansimonneau.fr/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.johansimonneau.fr/blog" },
-        { "@type": "ListItem", "position": 3, "name": "Enhanced Conversions sur Google Ads : comment ça marche, et les erreurs qui cassent le signal", "item": "https://www.johansimonneau.fr/google-ads-enhanced-conversions-tracking" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.johansimonneau.fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.johansimonneau.fr/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Enhanced Conversions Google Ads : comment ça marche, et les erreurs qui cassent le signal",
+          "item": "https://www.johansimonneau.fr/google-ads-enhanced-conversions-tracking"
+        }
       ]
     },
     {
       "@type": "BlogPosting",
-      "headline": "Enhanced Conversions sur Google Ads : comment ça marche, et les erreurs qui cassent le signal",
+      "headline": "Enhanced Conversions Google Ads : comment ça marche, et les erreurs qui cassent le signal",
       "image": "https://www.johansimonneau.fr/assets/img/blog-google-ads-enhanced-conversions-tracking-hero.png",
       "author": {
         "@type": "Person",
@@ -66,13 +81,21 @@ gtag('consent', 'default', {
         "url": "https://www.johansimonneau.fr"
       },
       "datePublished": "2026-11-07",
-      "dateModified": "2026-11-07",
-      "description": "Les conversions améliorées (Enhanced Conversions) récupèrent du signal de conversion perdu aux restrictions cookies. Mécanique réelle, les deux modes Web et Leads, et les erreurs de configuration les plus fréquentes.",
+      "dateModified": "2026-12-28",
+      "description": "Enhanced Conversions Google Ads : définition, réglage unique Web et Leads depuis 2026, activation pas à pas et erreurs qui bloquent le suivi.",
       "mainEntityOfPage": "https://www.johansimonneau.fr/google-ads-enhanced-conversions-tracking"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Faut-il encore choisir entre Enhanced Conversions for Web et for Leads ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. En 2026, Google a regroupé les deux dans un seul réglage, activé ou désactivé. Les deux usages existent toujours : conversion en ligne d'un côté, vente conclue plus tard dans un CRM de l'autre. Google Ads accepte désormais les données du tag, du Data Manager et des API en même temps."
+          }
+        },
         {
           "@type": "Question",
           "name": "Les Enhanced Conversions envoient-elles des données personnelles en clair à Google ?",
@@ -94,7 +117,7 @@ gtag('consent', 'default', {
           "name": "Pourquoi mes Enhanced Conversions ne remontent-elles aucune donnée malgré une configuration apparente ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La cause la plus fréquente est l'oubli d'activer l'option au niveau de chaque action de conversion dans l'interface Google Ads, en plus du tag technique. Viennent ensuite le mauvais mappage des variables dans Google Tag Manager, une configuration de Consent Mode qui bloque le signal, et des champs mal formatés (email mal saisi, téléphone incomplet)."
+            "text": "La cause la plus fréquente est un réglage resté inactif dans Google Ads, au niveau du compte ou d'une action de conversion, alors que le tag est en place. Viennent ensuite le mauvais mappage des variables dans Google Tag Manager, une configuration de Consent Mode qui bloque le signal, et des champs mal formatés (email mal saisi, téléphone incomplet)."
           }
         }
       ]
@@ -219,12 +242,12 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
   <section class="sub-header">
     <div class="container sub-header-inner">
       <a href="/blog" class="sub-pillar-tag">Blog</a>
-      <h1>Enhanced Conversions sur Google Ads : comment ça marche, et les erreurs qui cassent le signal</h1>
+      <h1>Enhanced Conversions Google Ads : comment ça marche, et les erreurs qui cassent le signal</h1>
       <p class="sub-hook">Beaucoup de comptes ont activé les conversions améliorées sans vérifier qu'elles remontent vraiment de la donnée. La mécanique est simple sur le papier, mais trois ou quatre erreurs de configuration suffisent à la rendre inopérante en silence.</p>
       <p class="sub-byline">
         <span>Johan Simonneau</span>
         <span>·</span>
-        <span>7 novembre 2026</span>
+        <span>7 novembre 2026, mis à jour le 28 décembre 2026</span>
         <span>·</span>
         <span>7 min de lecture</span>
       </p>
@@ -240,15 +263,39 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
   <section class="sub-article">
     <div class="container sub-article-inner">
 
+<p><strong>Les Enhanced Conversions (conversions améliorées, ou suivi avancé des conversions) complètent le suivi Google Ads avec des données clients hachées, comme l'email, pour retrouver des conversions que les cookies ne voient plus.</strong> Depuis 2026, les versions Web et Leads sont regroupées dans un seul réglage, activé ou désactivé (<a href="https://support.google.com/google-ads/answer/16884284" target="_blank" rel="noopener">aide Google Ads</a>).</p>
+
 <p>Les Enhanced Conversions (conversions améliorées) existent depuis plusieurs années dans Google Ads, mais leur adoption reste inégale&nbsp;: beaucoup de comptes ont coché l'option sans vérifier ensuite, via le rapport de diagnostic, que la donnée remonte réellement. Le principe est documenté par Google de façon précise&nbsp;: il vaut mieux le comprendre avant de l'activer que de cocher une case et espérer.</p>
 
 <h2>Le principe&nbsp;: hacher une donnée que vous possédez déjà</h2>
 
 <p>Le mécanisme complète le tag de conversion existant&nbsp;: au moment d'une conversion, le site capture un identifiant de première partie — email, téléphone, nom, adresse — le transforme en empreinte irréversible via l'algorithme SHA256, puis envoie cette empreinte à Google en même temps que le signal de conversion habituel. Google rapproche cette empreinte de ses propres données hachées côté utilisateurs connectés, pour rattacher des conversions qui auraient été perdues à cause des restrictions sur les cookies tiers, des bloqueurs de publicité, ou d'un parcours multi-appareils. Aucune donnée brute n'est transmise&nbsp;: seule l'empreinte circule, et Google indique supprimer les empreintes qui ne trouvent pas de correspondance.</p>
 
-<h2>Deux modes, pour deux types de conversion</h2>
+<h2>Ce qui a changé en 2026&nbsp;: un seul réglage pour Web et Leads</h2>
 
-<p>La version <strong>Enhanced Conversions for Web</strong> s'installe via gtag ou Google Tag Manager et hache la donnée au moment précis d'une conversion en ligne — un achat, une inscription, une soumission de formulaire. La version <strong>Enhanced Conversions for Leads</strong> répond à un besoin différent&nbsp;: les cycles de vente B2B où le lead capté sur le site ne devient client que des semaines plus tard, dans un CRM. Dans ce cas, l'identifiant du formulaire est haché et conservé, puis rattaché au clic publicitaire d'origine lors de l'import différé de la conversion offline. C'est la version la plus pertinente pour un cycle de vente long, et la plus souvent mal configurée faute de lien propre entre le CRM et Google Ads.</p>
+<p>Google a fusionné les deux réglages dans une option unique. Son aide annonce deux étapes&nbsp;: l'acceptation simultanée de toutes les sources de données à partir d'avril 2026, puis le réglage unique à partir de juin 2026. Ce qu'il faut retenir&nbsp;:</p>
+
+<ul class="sub-points">
+  <li><strong>Plus de méthode à choisir.</strong> Google Ads accepte en même temps les données du tag, du Data Manager et des connexions API.</li>
+  <li><strong>Migration automatique.</strong> Elle concerne les comptes qui ont déjà accepté les conditions de Google sur les données client.</li>
+  <li><strong>Imports par API à vérifier.</strong> Depuis le 15 juin 2026, les imports de conversions hors ligne et Enhanced Conversions for Leads passent par la Data Manager API et sont bloqués dans l'API Google Ads, hors accès maintenus par Google (<a href="https://support.google.com/google-ads/answer/16884284" target="_blank" rel="noopener">source</a>). Si votre CRM envoie ses conversions via un ancien connecteur, contrôlez qu'il fonctionne encore.</li>
+</ul>
+
+<h2>Comment activer les Enhanced Conversions</h2>
+
+<ul class="sub-points">
+  <li><strong>1. Ouvrir le réglage.</strong> Dans Google Ads, menu Objectifs, puis Paramètres.</li>
+  <li><strong>2. Déplier le panneau</strong> sur l'utilisation des données client.</li>
+  <li><strong>3. Activer.</strong> Cochez l'activation des conversions améliorées, puis acceptez les conditions sur les données.</li>
+  <li><strong>4. Vérifier la donnée envoyée.</strong> Votre tag ou Google Tag Manager doit transmettre l'email ou le téléphone au moment de la conversion.</li>
+  <li><strong>5. Contrôler</strong> le résultat dans le rapport de diagnostic.</li>
+</ul>
+
+<p>Le réglage existe aussi au niveau de chaque action de conversion, où il peut être désactivé.</p>
+
+<h2>Web et Leads&nbsp;: deux usages, un même réglage</h2>
+
+<p>L'usage <strong>Enhanced Conversions for Web</strong> s'installe via gtag ou Google Tag Manager et hache la donnée au moment précis d'une conversion en ligne — un achat, une inscription, une soumission de formulaire. L'usage <strong>Enhanced Conversions for Leads</strong> répond à un besoin différent&nbsp;: les cycles de vente B2B où le lead capté sur le site ne devient client que des semaines plus tard, dans un CRM. Dans ce cas, l'identifiant du formulaire est haché et conservé, puis rattaché au clic publicitaire d'origine lors de l'import différé de la conversion offline. C'est l'usage le plus pertinent pour un cycle de vente long, et le plus souvent mal configuré faute de lien propre entre le CRM et Google Ads.</p>
 
 <figure class="sub-figure">
   <img src="assets/img/blog-google-ads-enhanced-conversions-tracking-resource.png" alt="Schéma des deux modes Enhanced Conversions : for Web au moment de la conversion en ligne, for Leads via import différé depuis le CRM" width="900" height="340" loading="lazy">
@@ -265,11 +312,15 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
 
 <h2>Les erreurs qui cassent le signal en silence</h2>
 
-<p>Cinq causes reviennent le plus souvent, par ordre de fréquence observée&nbsp;: l'option « Activer les conversions améliorées » non cochée au niveau de chaque action de conversion individuelle dans l'interface Google Ads — l'erreur la plus courante, malgré un tag technique par ailleurs correctement posé&nbsp;; un mauvais mappage des variables dans Google Tag Manager, qui laisse les champs hachés vides&nbsp;; une configuration de consentement qui bloque le signal avant même qu'il parte&nbsp;; des données mal formatées (email mal saisi, numéro de téléphone incomplet) qui abaissent le taux de correspondance sans le faire tomber à zéro&nbsp;; et, côté Leads spécifiquement, un tag de liaison de conversion absent qui empêche de rattacher l'import offline au clic d'origine. Le rapport de diagnostic intégré à Google Ads reste l'outil officiel pour objectiver lequel de ces points touche un compte donné, plutôt que de deviner.</p>
+<p>Cinq causes reviennent le plus souvent, par ordre de fréquence observée&nbsp;: l'option jamais activée dans Google Ads, ou désactivée sur une action de conversion précise — l'erreur la plus courante, malgré un tag technique par ailleurs correctement posé&nbsp;; un mauvais mappage des variables dans Google Tag Manager, qui laisse les champs hachés vides&nbsp;; une configuration de consentement qui bloque le signal avant même qu'il parte&nbsp;; des données mal formatées (email mal saisi, numéro de téléphone incomplet) qui abaissent le taux de correspondance sans le faire tomber à zéro&nbsp;; et, côté Leads spécifiquement, un tag de liaison de conversion absent qui empêche de rattacher l'import offline au clic d'origine. Le rapport de diagnostic intégré à Google Ads reste l'outil officiel pour objectiver lequel de ces points touche un compte donné, plutôt que de deviner.</p>
 
 <h2>FAQ</h2>
 
 <div class="sub-faq">
+  <details>
+    <summary>Faut-il encore choisir entre Enhanced Conversions for Web et for Leads ?</summary>
+    <p>Non. En 2026, Google a regroupé les deux dans un seul réglage, activé ou désactivé. Les deux usages existent toujours&nbsp;: conversion en ligne d'un côté, vente conclue plus tard dans un CRM de l'autre. Google Ads accepte désormais les données du tag, du Data Manager et des API en même temps.</p>
+  </details>
   <details>
     <summary>Les Enhanced Conversions envoient-elles des données personnelles en clair à Google ?</summary>
     <p>Non. Les identifiants (email, téléphone, nom, adresse) sont hachés en SHA256 côté site avant tout envoi, de façon irréversible. Google indique ne recevoir que les empreintes hachées, jamais la donnée brute, et supprimer les hachages qui ne trouvent pas de correspondance.</p>
@@ -280,7 +331,7 @@ height="0" width="0" class="gtm-noscript-frame"></iframe></noscript>
   </details>
   <details>
     <summary>Pourquoi mes Enhanced Conversions ne remontent-elles aucune donnée malgré une configuration apparente ?</summary>
-    <p>La cause la plus fréquente est l'oubli d'activer l'option au niveau de chaque action de conversion dans l'interface Google Ads, en plus du tag technique. Viennent ensuite le mauvais mappage des variables dans Google Tag Manager, une configuration de Consent Mode qui bloque le signal, et des champs mal formatés (email mal saisi, téléphone incomplet).</p>
+    <p>La cause la plus fréquente est un réglage resté inactif dans Google Ads, au niveau du compte ou d'une action de conversion, alors que le tag est en place. Viennent ensuite le mauvais mappage des variables dans Google Tag Manager, une configuration de Consent Mode qui bloque le signal, et des champs mal formatés (email mal saisi, téléphone incomplet).</p>
   </details>
 </div>
 
