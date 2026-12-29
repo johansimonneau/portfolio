@@ -123,7 +123,7 @@ Johan intervient en mission freelance (pas d'agence, pas d'intermédiaire) sur l
 
 ### SEA
 
-- [Google Ads Demand Gen : ce qui change quand Display disparaît](https://www.johansimonneau.fr/google-ads-demand-gen-display-disparait): Depuis juin 2026, Google migre Display vers Demand Gen. Ce que vous gagnez, ce que vous perdez, et ce qu'il faut vérifier avant la bascule.
+- [Display vers Demand Gen sur Google Ads : ce qui change et comment migrer](https://www.johansimonneau.fr/google-ads-demand-gen-display-disparait): Depuis juin 2026, Google migre Display vers Demand Gen. Ce que vous gagnez, ce que vous perdez, et ce qu'il faut vérifier avant la bascule.
 - [Disclosure IA obligatoire dans vos pubs : ce qui change concrètement en 2026](https://www.johansimonneau.fr/disclosure-ia-publicite-obligations-2026): Google Ads, AI Act et loi new-yorkaise : les règles 2026 pour déclarer une création publicitaire générée par IA, et où placer le label.
 - [Black Friday 2026 : le calendrier de préparation Google Ads en 6 semaines](https://www.johansimonneau.fr/black-friday-2026-calendrier-preparation-google-ads): Le Black Friday se prépare six semaines avant. Le calendrier Google Ads semaine par semaine pour arriver au 27 novembre avec des campagnes prêtes.
 - [Smart Bidding : ce qu'il faut vérifier avant de lui laisser le volant](https://www.johansimonneau.fr/smart-bidding-google-ads-controle): Le Smart Bidding (tCPA, tROAS) peut très bien fonctionner ou détruire une campagne saine en quelques jours. Ce qui fait la différence chez vous.
